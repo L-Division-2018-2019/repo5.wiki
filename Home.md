@@ -3,7 +3,7 @@ Welcome to the repo5 wiki!
 
 ## Need statement: (1)Beach Cleaning Robot
 
-      The unimaginable act of people who are dumping waste,garbage and washing clothes has spoilt the lake's beauty. This contaminated lake is neglected by the government which has to be cleaned.
+      The unimaginable act of people who are dumping waste,garbage and washing clothes has spoilt the lake's beauty. The contaminated lake is neglected by the government which has to be cleaned.
 No steps has been taken to clean the lake and make it free from sewage .So through our project we are trying to enable the garbage treatment by using our Beach cleaning Robot.
 
 #### 1.Google and Youtube.
