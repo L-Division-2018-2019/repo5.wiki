@@ -70,13 +70,11 @@ A switch is a small control for an electrical device which you use to turn the d
 
 A battery is an electrochemical cell that can be charged electrically to provide a static potential for power or released electrical charge when needed.[10]
 
-####6.
+#### 6.
 
 
 
-
-
-####8. The estimated cost of the project is Rs.2000
+#### 8. The estimated cost of the project is Rs.2000
 
 
 
