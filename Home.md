@@ -6,7 +6,7 @@ Welcome to the repo5 wiki!
 The unimaginable act of people who are dumping waste,garbage and washing clothes has spoilt the beach beauty. The contaminated lake is neglected by the government which has to be cleaned.
 No steps has been taken to clean the lake and make it free from sewage .So through our project we are trying to enable the garbage treatment by using our Beach cleaning Robot.
 
-#### 1. The information sources searched are Google and Youtube.
+
 
 #### 2.The existing solutions are
 1. Solarino Sand Beach Cleaner Robot
