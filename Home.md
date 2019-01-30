@@ -30,6 +30,8 @@ Fig.2 Rf controlled beach controlled robot
 3.Intelli Trashcan
 
 It is a robot built to pick the trash from the floor.
+
+
 ![Intelli Trashcan](https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjhzdOT1JTgAhVMSX0KHQ1uAHMQjRx6BAgBEAU&url=https%3A%2F%2Fscielo.conicyt.cl%2Fscielo.php%3Fscript%3Dsci_arttext%26pid%3DS0718-33052016000400009&psig=AOvVaw0Pckrw2NR01o1y0KrWYXAR&ust=1548908544855788)
 
 Fig.3.Intelli Trashcan
