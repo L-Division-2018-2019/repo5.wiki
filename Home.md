@@ -13,6 +13,7 @@ No steps has been taken to clean the lake and make it free from sewage .So throu
 
 It is a silent and eco-friendly robot called as Solarino beach cleaner robot.It is totally electrically driven and does not use internal combustion engines but uses electric linear actuators to configure the working depth parameter.
 
+
 ![Solarino beach cleaner robot](https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwj8kd3E0pTgAhVFKY8KHS3CDZwQjRx6BAgBEAU&url=http%3A%2F%2Fwww.beachsafe.com.tr%2Fen%2Fsayfa%2Fbeach-cleaner-robot&psig=AOvVaw3AXP-Z8LZq3iW54JSdb2pN&ust=1548908102058020)
 
 Fig.1 Solarino Beach cleaner robot[1]
@@ -20,6 +21,8 @@ Fig.1 Solarino Beach cleaner robot[1]
 2.Rf controlled beach cleaner robot
 
 Collectively these three electrical motors can be wirelessly driven by a radio frequency based remote controlled.Cleaning mechanism of this beach cleaner robot is also equipped with a wire mesh which separates the beach sand from the garbage.
+
+
 ![Rf controlled beach cleaner robot](https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwib9MPC05TgAhVbi3AKHayICooQjRx6BAgBEAU&url=https%3A%2F%2Fbramante-it.com%2Fbeach-cleaning-equipment&psig=AOvVaw1maMlFJ0Hcw9OB7ZpsI53i&ust=1548908374040096)
 
 Fig.2 Rf controlled beach controlled robot
