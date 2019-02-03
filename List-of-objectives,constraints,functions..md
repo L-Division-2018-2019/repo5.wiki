@@ -6,7 +6,7 @@
 
 ## Constraints:-
 1) The cost of robot should not exceed Rs. 2000/-.
-2) It should not exceed 8kg.
+2) It should not exceed 2kg.
 
 ## Functions:-
 1) The robot has a sensor through which it senses the garbage.
