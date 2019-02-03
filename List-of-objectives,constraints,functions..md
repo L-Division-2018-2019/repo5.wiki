@@ -1,4 +1,4 @@
-# Problem definition:
+
 ## Objectives:-
 1) Robot must be made safe.
 2) Robot must be affordable(low maintenance).
