@@ -11,7 +11,7 @@ Components required to develop Beach Cleaning Boat:
 
 1. Propeller
 
-A propeller is a type of fan that transmits power by converting rotational motion into thrust[1]
+A propeller is a type of fan that transmits power by converting rotational motion into thrust[1].
 
 2.DC motor
 
