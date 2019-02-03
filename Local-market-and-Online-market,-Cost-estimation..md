@@ -1,9 +1,10 @@
 # 7. local and Online market:
 
-## JCB 
+1.JCB 
 
 The telehandler part of JCB gives the idea of  collecting the waste materials into the trash box.
-## Sensors
+
+2.Sensors
 
 It gives the idea to detect the waste materials present on  the sand. 
 
