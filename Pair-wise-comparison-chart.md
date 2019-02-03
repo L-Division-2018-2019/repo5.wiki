@@ -1,5 +1,3 @@
-# Pair-wise comparison chart
-
 <table style="width:100%">
   <tr>
     <th>Goals</th>
