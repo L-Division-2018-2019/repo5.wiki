@@ -1,4 +1,4 @@
-# 7. local and Online market:
+# 7. Local and Online market:
 
 1.JCB 
 
