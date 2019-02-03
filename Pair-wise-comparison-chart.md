@@ -2,7 +2,7 @@
   <tr>
     <th>Goals</th>
     <th>Safety</th> 
-    <th>Cost efficient</th>
+    <th>Affordable</th>
     <th>User friendly</th>
     <th>Score</th>
   </tr>
