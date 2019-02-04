@@ -125,15 +125,9 @@ Awareness can be made by volunteer activities that take place on a regular basis
 
 
 
-#### 7. Local and Online market:
-
-1.JCB 
+#### 7. Local and Online market: 
 
 The telehandler part of JCB gives the idea of  collecting the waste materials into the trash box.
-
-2.Sensors
-
-It gives the idea to detect the waste materials present on  the sand. 
 
 
 #### 8. Cost estimation
