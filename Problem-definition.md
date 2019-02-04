@@ -58,13 +58,13 @@
 <table style="width:100%">
   <tr>
     <th>Goals</th>
-    <th>Safe to use</th>
+    <th>Durable</th>
     <th>Affordable</th>
     <th>User friendly</th>
     <th>Score</th>
   </tr>
   <tr>
-    <td>Safe to use</td>
+    <td>Durable</td>
     <td>***</td> 
     <td>1</td>
     <th>1</th>
