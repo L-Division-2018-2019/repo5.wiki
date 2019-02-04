@@ -46,7 +46,6 @@ Fig.3.Intelli Trashcan
 
 #### 4. The components needed for the project 
 Components required to develop Beach Cleaning Boat:
-* Propeller
 * DC motor
 * Actuator
 * Switch
@@ -55,34 +54,30 @@ Components required to develop Beach Cleaning Boat:
 * Microcontroller
 
 
-1. Propeller
-
-A propeller is a type of fan that transmits power by converting rotational motion into thrust[1].
-
-2.DC motor
+1.DC motor
 
 A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy.[4]
 The working of DC motor is based on the principle that when a current carrying conductor is placed in a magnetic field, it experiences a mechanical force. [2]
 
 
-3.Actuator
+2.Actuator
 
 An actuator is a component of a machine that is responsible for moving and controlling a mechanism or system[3]
 The basic working principle of electric linear actuators is to convert the rotary motion into a linear motion. This conversion of motion is done with the help of a gearbox and a lead screw. These are the two most important electric linear actuator parts.[4]
 
-4.Switch
+3.Switch
 
 A switch is a small control for an electrical device which you use to turn the device on or off.[5]
 
-5.Battery
+4.Battery
 
 A battery is an electrochemical cell that can be charged electrically to provide a static potential for power or released electrical charge when needed.[6]
 
-6.Bolt/nut
+5.Bolt/nut
 
 A nut is a type of fastener with a threaded hole. Nuts are almost always used in conjunction with a mating bolt to fasten multiple parts together. The two partners are kept together by a combination of their threads' friction (with slight elastic deformation), a slight stretching of the bolt, and compression of the parts to be held together.[7] 
 
-7.Microcontroller
+6.Microcontroller
 
 It is a small computer on a single integrated circuit.[8]
 
@@ -143,15 +138,14 @@ It gives the idea to detect the waste materials present on  the sand.
 
 #### 8. Cost estimation
 
-1) Propeller - 300.00
-2) DC motor 12 V - 300.00
-3) Linear actuator - 270.00
-4) Switch - 84.00
-5) Battery (12V) - 349.00
-6) Microcontroller - 300.00
-7) Bluetooth sensor - 397.00
+1) DC motor 12 V - 300.00
+2) Linear actuator - 270.00
+3) Switch - 84.00
+4) Battery (12V) - 349.00
+5) Microcontroller - 300.00
+6) Bluetooth sensor - 397.00
 
-Total cost - Rs.2000
+Total cost - Rs.1700
 
 
 
