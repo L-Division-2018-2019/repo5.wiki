@@ -7,8 +7,8 @@
     <th>Answers</th> 
   </tr>
    <tr>
-    <td>What can be the cost of the robot?</td>
-    <td>It does not exceed Rs.2000/-</td>
+    <td>What is the cost of the robot?</td>
+  <td>It should not exceed Rs.2000/-</td>
   <tr>
 <tr>
     <td>What is the weight of waste that a trash pan can hold?</td>
@@ -18,15 +18,17 @@
     <td>The robot should not be more than 45cms in height.</td>
     </tr>
   <tr>
-    <td>What is the maximum weight that a  robot can be?</td>
-    <td>It does not exceed 2kg.</td>
+    <td>What is the maximum weight of the robot?</td>
+    <td>It should not exceed 2kg</td>
     
   </tr>
 <tr>
-    <td>How the robot can be controlled?</td>
+    <td>How the robot is controlled?</td>
     <td>It is controlled by the user through Bluetooth.</td>
-    
   </tr>
+<tr>
+    <td>What is the minimum weight that a robot can lift?</td>
+    <td>It can lift atleast 500gms.</td>
 </table>
 
 ### 2. Requirements
@@ -88,7 +90,7 @@
 ### 4. List of Objectives:-
 1) The robot is used to pick the waste.
 2) The robot should be controlled by the user.
-3) It should be able to sort the waste and the sand.
+3) It should be able to sort the waste from the sand.
 4) The robot should be able to move.
 
 
