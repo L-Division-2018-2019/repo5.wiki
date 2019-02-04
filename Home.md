@@ -81,7 +81,6 @@ A nut is a type of fastener with a threaded hole. Nuts are almost always used in
 
 It is a small computer on a single integrated circuit.[8]
 
-
 #### 5. Parts used for robot :
 
 <table style="width:100%">
