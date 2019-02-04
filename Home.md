@@ -141,10 +141,15 @@ It gives the idea to detect the waste materials present on  the sand.
 
 #### 8. Cost estimation
 
-The total cost for the existing solution=Rs.2000/-
+1) Propeller - 300.00
+2) DC motor 12 V - 300.00
+3) Linear actuator - 270.00
+4) Switch - 84.00
+5) Battery (12V) - 349.00
+6) Microcontroller - 300.00
+7) Bluetooth sensor - 397.00
 
-
-
+Total cost - Rs.2000
 
 
 
