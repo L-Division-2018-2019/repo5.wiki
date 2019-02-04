@@ -11,23 +11,46 @@
     <td>It does not exceed Rs.2000/-</td>
   <tr>
 <tr>
-    <td>What is the capacity of the trash box that it can hold?</td>
-    <td>It can hold upto 5kg of waste materials.</td>
+    <td>What is the weight of waste that a trash pan can hold?</td>
+    <td>It should be able to carry the waste of atleast 1kg.</td>
    <tr>
-    <td>What can be the size of the robot?</td>
-    <td>The structure of the robot is made of aluminiums sizes 52*74*17cms. The shovel of the robot width is 49cms and the trash box in the robot size is 35*36*40cms.[1]</td>
+    <td>What is the size of the robot?</td>
+    <td>The robot should not be more than 45cms in height.</td>
     </tr>
   <tr>
     <td>What is the maximum weight that a  robot can be?</td>
-    <td>It does not exceed 10kg.</td>
+    <td>It does not exceed 2kg.</td>
     
   </tr>
 <tr>
     <td>How the robot can be controlled?</td>
-    <td>Through bluetooth or wireless.</td>
+    <td>It is controlled by the user through Bluetooth.</td>
     
   </tr>
 </table>
+
+### 2. Requirements
+<table style="width:100%">
+      
+  </tr> 
+ <tr>
+    <th>Observations and from Lit survey</th>
+    <th>Requirements/th>
+  </tr>
+   <tr>
+    <td>Based on the cost of competing products (robot) in the market</td>
+    <td> cost of the robot should lie between Rs. 2000/- Rs.3000/-</td>
+  <tr>
+<tr>
+    <td>based on the aright upto which the robot can lift</td>
+    <td>robot should be able to lift atleast  waste of 500 gms</td>
+   <tr>
+    <td>Based on the time upto which it can work continuously</td>
+    <td>It should be able to work atleast for 1 hour</td>
+    </tr>
+  </table>
+
+
 
 ### 3.Pair wise comparison chart
 <table style="width:100%">
@@ -63,18 +86,25 @@
 </table>
 
 ### 4. List of Objectives:-
-Design a robot which should be safe, affordable and user friendly.
+1) The robot is used to pick the waste.
+2) The robot should be controlled by the user.
+3) It should be able to sort the waste and the sand.
+4) The robot should be able to move.
+
 
 ### 5.List of Constraints:-
-Design a robot which should be safe, affordable and user friendly. Cost of the robot should not exceed Rs 2000/- and weight of the robot should not exceed 2kg.
+1) The weight of the robot should not exceed 2kg.
+2) The robot should not be more than 45cms in height.
+3) It should be able to pick the waste of atleast 500gms.
+4) The robot should atleast work for 1 hour continuously.
+5) The cost of the robot should not exceed Rs.2000/-
 
 ### 6.List of Functions:-
-1) The robot should be able to move its arm.
-2) It should be able to pick the waste of particular weight.
+1) The robot should be able to move.
+2) It should be able to pick the waste.
 3) It should move in the directed way.
 4) It should place the waste in the trash pan.
+5) It should be able to perform the actions as directed by the user.
 
-
-
-References:
-1. http://ipcbee.com/vol66/019-IEEA2014-A044.pdf
+### 7.Problem definition
+Design a robot which can pick the waste, sort the waste from the sand,place it in the trash pan.It should be able to lift the waste of atleast 500gms and work atleast for 1hour continously which is controlled by the user.
