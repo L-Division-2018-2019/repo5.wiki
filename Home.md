@@ -82,6 +82,17 @@ A battery is an electrochemical cell that can be charged electrically to provide
 
 A nut is a type of fastener with a threaded hole. Nuts are almost always used in conjunction with a mating bolt to fasten multiple parts together. The two partners are kept together by a combination of their threads' friction (with slight elastic deformation), a slight stretching of the bolt, and compression of the parts to be held together.[7] 
 
+#### 6. The direct solutions available for the need statement 
+
+1. Hand picking
+  
+The waste around the beach can be directly cleaned by hand picking method which involves manually picking the waste and dumping into the bin.
+
+2. By giving awareness
+
+Awareness can be made by volunteer activities that take place on a regular basis to collect the garbage from the beach and to make the beach a nicer and safer place.
+
+
 7.Microcontroller
 
 It is a small computer on a single integrated circuit.[8]
