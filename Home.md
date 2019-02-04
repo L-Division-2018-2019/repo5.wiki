@@ -82,6 +82,37 @@ A battery is an electrochemical cell that can be charged electrically to provide
 
 A nut is a type of fastener with a threaded hole. Nuts are almost always used in conjunction with a mating bolt to fasten multiple parts together. The two partners are kept together by a combination of their threads' friction (with slight elastic deformation), a slight stretching of the bolt, and compression of the parts to be held together.[7] 
 
+#### 5. Parts used for robot :
+
+<table style="width:100%">
+  <tr>
+    <th>Electrical</th>
+    <th>Mechanical</th> 
+    <th>Working</th>
+  </tr>
+  <tr>
+    <td>Sensor</td>
+    <td>Dc Motor</td> 
+    <td>Detect the speed and converts current into mechanical work</td>
+  </tr>
+  <tr>
+    <td>Battery</td>
+    <td>Actuators</td> 
+    <td>Supplies the current and controls the mechanism of the system</td>
+  </tr>
+  <tr>
+    <td>Switch</td>
+    <td>Propeller</td>
+    <td>Supplies the current and moving of the system</td>
+  </tr>
+  <tr>
+    <td>Microcontroller</td>
+    <td>Nut/Bolt</td>
+    <td>Controls the speed of the system and to lock the friction between them</td>
+  </tr>
+</table>
+
+
 #### 6. The direct solutions available for the need statement 
 
 1. Hand picking
