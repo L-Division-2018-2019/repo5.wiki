@@ -90,8 +90,9 @@
 ### 4. List of Objectives:-
 1) The robot is used to pick the waste.
 2) The robot should be controlled by the user.
-3) It should be able to sort the waste from the sand.
-4) The robot should be able to move.
+3) The robot should be able to move.
+4) It should be able to sort the waste from the sand.
+5) The robot should be able to place the waste in the trash pan.
 
 
 ### 5.List of Constraints:-
