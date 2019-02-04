@@ -1,16 +1,9 @@
 
 ## Objectives:-
-1) Robot must be made safe.
-2) Robot must be affordable(low maintenance).
-3) It should be user friendly.
+Design a robot which should be safe, affordable and user friendly.
 
 ## Constraints:-
-1) The cost of robot should not exceed Rs. 2000/-.
-2) It should not exceed 2kg.
+Design a robot which should be safe, affordable and user friendly. Cost of the robot should not exceed Rs 2000/- and weight of the robot should not exceed 2kg.
 
 ## Functions:-
-1) The robot has a sensor through which it senses the garbage.
-2) It removes rubbish and other foreign matter from both wet and dry sand.
-
-
-
+Design a robot that can pick the waste materials from the sand. Materials used should be non corrosive and light weight. Weight of the robot should not exceed 2kg and cost of the robot should not exceed Rs 2000/-.
