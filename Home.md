@@ -98,7 +98,7 @@ It is a small computer on a single integrated circuit.[8]
   <tr>
     <td>Sensor</td>
     <td>Dc Motor</td> 
-    <td>Detect the speed and converts current into mechanical work</td>
+    <td>Converts current into mechanical work</td>
   </tr>
   <tr>
     <td>Battery</td>
