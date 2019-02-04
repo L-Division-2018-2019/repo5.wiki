@@ -93,7 +93,7 @@
 3) The robot should be able to move front,back,left and right.
 4) It should be able to sort the waste from the sand.
 5) The robot should be able to place the waste in the trash pan.
-6) The wheels used should be unstuck from sand.
+6) The wheels used should be able to move on sand.
 
 ### 5.List of Constraints:-
 1) The weight of the robot should not exceed 2kg.
