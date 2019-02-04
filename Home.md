@@ -173,5 +173,10 @@ References:
 7. https://www.skyfilabs.com/project-ideas/water-cleaning-boat 
 8. https://en.m.wikipedia.org
 
+1. https://www.engineersgarage.com
+2. https://www.tigertek.com
+3. https://www.elprocus.com
+4. https://www.elprocus.com
+
 
 
