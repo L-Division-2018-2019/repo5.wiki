@@ -6,4 +6,7 @@ Design a robot which should be safe, affordable and user friendly.
 Design a robot which should be safe, affordable and user friendly. Cost of the robot should not exceed Rs 2000/- and weight of the robot should not exceed 2kg.
 
 ## Functions:-
-Design a robot that can pick the waste materials from the sand. Materials used should be non corrosive and light weight. Weight of the robot should not exceed 2kg and cost of the robot should not exceed Rs 2000/-.
+1) The robot should be able to move its arm.
+2) It should be able to pick the waste of particular weight.
+3) It should move in the directed way.
+4) It should place the waste in the trash pan.
