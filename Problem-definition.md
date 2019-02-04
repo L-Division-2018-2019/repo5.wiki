@@ -36,7 +36,7 @@
       
   </tr> 
  <tr>
-    <th>Observations and from Lit survey</th>
+    <th>Observations from Lit survey</th>
     <th>Requirements/th>
   </tr>
    <tr>
