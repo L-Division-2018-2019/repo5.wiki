@@ -62,13 +62,13 @@
  
 </table>
 
-## 4. List of Objectives:-
+### 4. List of Objectives:-
 Design a robot which should be safe, affordable and user friendly.
 
-## 5.List of Constraints:-
+### 5.List of Constraints:-
 Design a robot which should be safe, affordable and user friendly. Cost of the robot should not exceed Rs 2000/- and weight of the robot should not exceed 2kg.
 
-## 6.List of Functions:-
+### 6.List of Functions:-
 1) The robot should be able to move its arm.
 2) It should be able to pick the waste of particular weight.
 3) It should move in the directed way.
