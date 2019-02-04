@@ -86,6 +86,21 @@ A nut is a type of fastener with a threaded hole. Nuts are almost always used in
 
 It is a small computer on a single integrated circuit.[8]
 
+# 7. Local and Online market:
+
+1.JCB 
+
+The telehandler part of JCB gives the idea of  collecting the waste materials into the trash box.
+
+2.Sensors
+
+It gives the idea to detect the waste materials present on  the sand. 
+
+
+# 8. Cost estimation
+
+The total cost for the existing solution=Rs.2000/-
+
 
 
 
