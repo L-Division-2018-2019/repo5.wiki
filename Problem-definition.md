@@ -68,7 +68,7 @@
       
   </tr> 
  <tr>
-    <th>Observtions and from the list of Survey</th>
+    <th>Observtions from  Survey</th>
     <th>Requirements</th> 
   </tr>
    <tr>
