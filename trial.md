@@ -1,0 +1,1 @@
+![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&ved=2ahUKEwjOqaOPtabgAhXFLo8KHefQBZYQjRx6BAgBEAU&url=https%3A%2F%2Fwww.environmental-expert.com%2Fproducts%2Fsolarino-sand-beach-cleaner-robot-594370&psig=AOvVaw0b4iY-tWMAKXTZB7AW3UOE&ust=1549518689048007)
