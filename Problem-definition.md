@@ -136,36 +136,37 @@
 </table>
 
 ### 4. List of Objectives:-
-1) The robot is used to pick the waste.
-2) The robot should be controlled by the user through bluetooth.
-3) The robot should be user friendly.
+1) The robot is used to collect the waste.
+2) The robot should be controlled by the user remotely.
+3) The robot should be easy to operate.
 4) The robot should be able to move on sand.
-5) It should be portable.
-6) The wheels should have the capacity to move on sand.
-7) The robot should have low-maintenance.
+5) It should be easily transportable.
+6) The robot should water proof.
+7) It should be shock proof.
+8) The materials used should have longer shelf life.
 
 Problem definition(Version 1.1)
-Design a robot which is user-friendly,which has low maintainance, more durability and portable.
-
+Design a robot which collects the waste from the sand,which is easy to operate, shock proof, water proof,easily transportable,has longer shelf life and controlled by the user remotely.
+  
 ### 5.List of Constraints:-
-1) The weight of the robot should not exceed 2kg.
-2) The robot should not be more than 45cms in height.
-3) It should be able to pick the waste of atleast 500gms.
-4) The robot should atleast work for 1 hour continuously.
+1) The weight of the robot should not exceed 4kg.
+2) The robot should not be more than 50cms in height.
+3) It should be able to accommodate waste upto 400gms.
+4) The robot should atleast work for 3 hour continuously.
 5) The cost of the robot should not exceed Rs.2000/-
 
 Problem definition(Version 1.2)
-Design a robot which is user-friendly,which has low maintainance, more durability and portable.The weight and height of the robot should not exceed 2kg and 50cms respectively.It should be able to pick the waste of atleast 500gms and work for atleast 1hour continuously using the power source and the cost should not exceed Rs.2000/-
+Design a robot which collects the waste from the sand,which is easy to operate, shock proof, water proof,easily transportable,has longer shelf life and controlled by the user remotely.The weight and height of the robot should not exceed 4kg and 50cms respectively.It should be able to accommodate the waste upto 500gms and work for atleast 3hour continuously using the power source and the cost should not exceed Rs.2000/-
 
 
 
 ### 6.List of Functions:-
-1) The robot should pick the waste
-2) It should  sort the waste collected from sand.
+1) The robot should collect the waste
+2) It should  separate the waste collected from sand.
 3) It should place the collected waste in the trash pan.
 4) It should be able to perform the actions as directed by the user.
 
 ### 7.Problem definition(Version 1.3)
-Design a robot which is user-friendly,which has low maintainance, more durability and portable.The weight and height of the robot should not exceed 2kg and 50cms respectively.It should be able to pick the waste of atleast 500gms and work for atleast 1hour continuously using the power source and the cost should not exceed Rs.2000/-.The robot should be able to move as directed by the user and pick the waste and place it on the trash pan by sorting it from the sand.
+Design a robot which collects the waste from the sand,which is easy to operate, shock proof, water proof,easily transportable,has longer shelf life and controlled by the user remotely.The weight and height of the robot should not exceed 4kg and 50cms respectively.It should be able to accommodate the waste upto 500gms and work for atleast 3hour continuously using the power source and the cost should not exceed Rs.2000/-The robot should be able to move as directed by the user remotely and collect the waste and place it on the trash pan by separating it from the sand.
 
 
