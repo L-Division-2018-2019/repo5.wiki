@@ -36,17 +36,17 @@
   <tr>
 <tr>
     <td>What should be the minimum weight that a robot should lift?</td>
-    <td>It should be able to pick waste of atleast 500 gms.</td>
+    <td>It should be able to accommodate the waste upto 500 gms.</td>
    <tr>
     <td>What is the minimum time that the robot should work continuously?</td>
-    <td>The robot should be able to work atleast for 1 hour continuously.</td>
+    <td>The robot should be able to work atleast for 3 hour continuously.</td>
     </tr>
   <tr>
     <td>What should be the cost limit of the robot?</td>
     <td>The cost of the robot should not exceed Rs.2000</td>
  </tr>
 <tr>
-    <td>Whether the robot should be able to sort the waste from the sand</td>
+    <td>Whether the robot should be able to separate the waste from the sand</td>
     <td>Yes.</td>
   </tr>
 <tr>
@@ -84,7 +84,7 @@
     <td>Robot should be able to lift atleast waste of 500gms.</td>
    <tr>
     <td>Based on the time upto which it can work continuously</td>
-    <td>It should be able to work atleast for 1 hour.</td>
+    <td>It should be able to work atleast for 3 hour.</td>
     </tr>
    >
   </table>
