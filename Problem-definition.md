@@ -80,7 +80,7 @@
   <td>Cost of the robot should lie between Rs.2000 to Rs.3000.</td>
   <tr>
 <tr>
-    <td>Based on the weight upto which thhe  robot can lift.</td>
+    <td>Based on the weight upto which the  robot can lift.</td>
     <td>Robot should be able to lift atleast waste of 500gms.</td>
    <tr>
     <td>Based on the time upto which it can work continuously</td>
