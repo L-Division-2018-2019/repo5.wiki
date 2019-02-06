@@ -11,20 +11,20 @@
   <td>The robot is used to pick the waste.</td>
   <tr>
 <tr>
-    <td>How should be the robot contolled?</td>
+    <td>How should the robot be controlled?</td>
     <td>The robot is controlled by user.</td>
    <tr>
     <td>What mechanism are you going to use to control the robot?</td>
-    <td>The robot is controlled by user through bluetooth.</td>
+    <td>The robot is controlled by user through _bluetooth_.</td>
     </tr>
   <tr>
     <td>What is the preferable power source?</td>
-    <td>Battery is ised as the preferable power source.</td>
+    <td>Battery is used as the preferable power source.</td>
     
   </tr>
 <tr>
-    <td>Should it be affordable?</td>
-    <td>Yes.</td>
+    <td>Should it be portable?</td>
+    <td>Yes</td>
   </tr>
 <tr>
     <td>What should be the weight of robot?</td>
@@ -119,10 +119,13 @@
 1) The robot is used to pick the waste.
 2) The robot should be controlled by the user through bluetooth.
 3) The robot should be user friendly.
-4) It should be able portable.
-5) The robot should be able to move on sand.
+4) The robot should be able to move on sand.
+5) It should be portable.
 6) The wheels should have the capacity to move on sand.
 7) The robot should have low-maintenance.
+
+Problem definition(Version 1.1)
+Design a robot which is user-friendly,which has low maintainance, more durability and portable.
 
 ### 5.List of Constraints:-
 1) The weight of the robot should not exceed 2kg.
@@ -131,12 +134,18 @@
 4) The robot should atleast work for 1 hour continuously.
 5) The cost of the robot should not exceed Rs.2000/-
 
-### 6.List of Functions:-
-1) The robot should be able to move.
-2) It should be able to pick the waste.
-3) It should move in the directed way.
-4) It should place the waste in the trash pan.
-5) It should be able to perform the actions as directed by the user.
+Problem definition(Version 1.2)
+Design a robot which is user-friendly,which has low maintainance, more durability and portable.The weight and height of the robot should not exceed 2kg and 50cms respectively.It should be able to pick the waste of atleast 500gms and work for atleast 1hour continuously using the power source and the cost should not exceed Rs.2000/-
 
-### 7.Problem definition
-Design a robot which can pick the waste, sort the waste from the sand,place it in the trash pan.It should be able to lift the waste of atleast 500gms and work atleast for 1hour continously which is controlled by the user.
+
+
+### 6.List of Functions:-
+1) The robot should pick the waste
+2) It should  sort the waste collected from sand.
+3) It should place the collected waste in the trash pan.
+4) It should be able to perform the actions as directed by the user.
+
+### 7.Problem definition(Version 1.3)
+Design a robot which is user-friendly,which has low maintainance, more durability and portable.The weight and height of the robot should not exceed 2kg and 50cms respectively.It should be able to pick the waste of atleast 500gms and work for atleast 1hour continuously using the power source and the cost should not exceed Rs.2000/-.The robot should be able to move as directed by the user and pick the waste and place it on the trash pan by sorting it from the sand.
+
+
