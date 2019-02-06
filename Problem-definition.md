@@ -36,7 +36,7 @@
   <tr>
 <tr>
     <td>What should be the minimum weight that a robot should lift?</td>
-    <td>It should be able to accommodate the waste upto 500 gms.</td>
+    <td>It should be able to accommodate the waste upto 400 gms.</td>
    <tr>
     <td>What is the minimum time that the robot should work continuously?</td>
     <td>The robot should be able to work atleast for 3 hours continuously.</td>
