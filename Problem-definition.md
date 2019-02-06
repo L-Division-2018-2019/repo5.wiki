@@ -28,7 +28,7 @@
   </tr>
 <tr>
     <td>What should be the weight of robot?</td>
-    <td>It should not exceed 2kg.</td>
+    <td>It should not exceed 4kg.</td>
 </tr>
 <tr>
     <td>What should be the height of robot?</td>
