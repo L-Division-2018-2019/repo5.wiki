@@ -39,7 +39,7 @@
     <td>It should be able to accommodate the waste upto 500 gms.</td>
    <tr>
     <td>What is the minimum time that the robot should work continuously?</td>
-    <td>The robot should be able to work atleast for 3 hour continuously.</td>
+    <td>The robot should be able to work atleast for 3 hours continuously.</td>
     </tr>
   <tr>
     <td>What should be the cost limit of the robot?</td>
@@ -58,10 +58,6 @@
     <td>The robot is used on sand surface.</td>
     </tr>
   <tr>
-    <td>What is the specification of the wheels used?</td>
-    <td>The wheels should have the capacity to move on sand</td>
- </tr>
-<tr>
     <td>Should it be user friendly</td>
     <td>Yes.</td>
   </tr>
