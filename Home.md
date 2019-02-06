@@ -152,24 +152,20 @@ Total cost - Rs.1700
 
 References:
 1. https://www.google.com/urlsa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwj8kd3E0pTgAhVFKY8KHS3CDZwQjRx6BAgBEAU&url=http%3A%2F%2Fwww.beachsafe.com.tr%2Fen%2Fsayfa%2Fbeach-cleaner-robot&psig=AOvVaw3AXP-Z8LZq3iW54JSdb2pN&ust=1548908102058020
-
 2.https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwj8kd3E0pTgAhVFKY8KHS3CDZwQjRx6BAgBEAU&url=http%3A%2F%2Fwww.beachsafe.com.tr%2Fen%2Fsayfa%2Fbeach-cleaner-robot&psig=AOvVaw3AXP-Z8LZq3iW54JSdb2pN&ust=1548908102058020
-
 3.https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjhzdOT1JTgAhVMSX0KHQ1uAHMQjRx6BAgBEAU&url=https%3A%2F%2Fscielo.conicyt.cl%2Fscielo.php%3Fscript%3Dsci_arttext%26pid%3DS0718-33052016000400009&psig=AOvVaw0Pckrw2NR01o1y0KrWYXAR&ust=1548908544855788
-
-1. https://www.skyfilabs.com/project-ideas/water-cleaning-boat
-2. https://en.wikipedia.org/wiki/DC_motor
-3. https://en.wikipedia.org/wiki/Actuator
-4. https://www.venturemfgco.com/blog/guide-working-electric-linear-actuators/
-5. https://www.collinsdictionary.com/dictionary/english/switch
-6. https://searchmobilecomputing.techtarget.com/definition/battery
-7. https://www.skyfilabs.com/project-ideas/water-cleaning-boat 
-8. https://en.m.wikipedia.org
-
-1. https://www.engineersgarage.com
-2. https://www.tigertek.com
-3. https://www.elprocus.com
-4. https://www.elprocus.com
+4. https://www.skyfilabs.com/project-ideas/water-cleaning-boat
+5. https://en.wikipedia.org/wiki/DC_motor
+6. https://en.wikipedia.org/wiki/Actuator
+7. https://www.venturemfgco.com/blog/guide-working-electric-linear-actuators/
+8. https://www.collinsdictionary.com/dictionary/english/switch
+9. https://searchmobilecomputing.techtarget.com/definition/battery
+10. https://www.skyfilabs.com/project-ideas/water-cleaning-boat 
+11. https://en.m.wikipedia.org
+12. https://www.engineersgarage.com
+13. https://www.tigertek.com
+14. https://www.elprocus.com
+15. https://www.elprocus.com
 
 
 
