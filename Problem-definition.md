@@ -8,7 +8,7 @@
   </tr>
    <tr>
     <td>What is the use of robot?</td>
-  <td>The robot is used to pick the waste.</td>
+  <td>The robot is used to collect the waste.</td>
   <tr>
 <tr>
     <td>How should the robot be controlled?</td>
