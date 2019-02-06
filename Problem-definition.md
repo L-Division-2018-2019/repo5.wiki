@@ -15,7 +15,7 @@
     <td>The robot is controlled by user.</td>
    <tr>
     <td>What mechanism are you going to use to control the robot?</td>
-    <td>The robot is controlled by user through _bluetooth_.</td>
+    <td>The robot is controlled by user via **bluetooth**.</td>
     </tr>
   <tr>
     <td>What is the preferable power source?</td>
