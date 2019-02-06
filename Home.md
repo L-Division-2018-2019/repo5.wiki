@@ -14,6 +14,10 @@ No steps has been taken to clean the lake and make it free from sewage .So throu
 
 ![Solarino beach cleaner robot](https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwj8kd3E0pTgAhVFKY8KHS3CDZwQjRx6BAgBEAU&url=http%3A%2F%2Fwww.beachsafe.com.tr%2Fen%2Fsayfa%2Fbeach-cleaner-robot&psig=AOvVaw3AXP-Z8LZq3iW54JSdb2pN&ust=1548908102058020)
 
+
+
+
+
 Fig.1 Solarino Beach cleaner robot[1]
 
 2.Rf controlled beach cleaner robot
