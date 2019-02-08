@@ -22,19 +22,11 @@ Collectively these three electrical motors can be wirelessly driven by a radio f
 
 ![](https://user-images.githubusercontent.com/46918260/52492859-18385080-2bf0-11e9-9033-19ca007ac358.PNG)
 
-
-
-Fig.2 Rf controlled beach controlled robot
-
 3.Intelli Trashcan
 
 It is a robot built to pick the trash from the floor.
-
-
-![Intelli Trashcan](https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjhzdOT1JTgAhVMSX0KHQ1uAHMQjRx6BAgBEAU&url=https%3A%2F%2Fscielo.conicyt.cl%2Fscielo.php%3Fscript%3Dsci_arttext%26pid%3DS0718-33052016000400009&psig=AOvVaw0Pckrw2NR01o1y0KrWYXAR&ust=1548908544855788)
-
-Fig.3.Intelli Trashcan
-
+![](https://cdn.josephjoseph.com/media/catalog/product/cache/4/small_image/af097278c5db4767b0fe9bb92fe21690/t/i/titan-trash-compactor-co1_1_3.jpg)
+Fig.3.Intelli Trashcan[3]
 
 #### 3. Links of the DIY projects with respect to River Cleaning robot
 1. https://youtu.be/175gbtXfUQk
@@ -154,11 +146,8 @@ Total cost - Rs.1700
 
 References:
 1. https://d3pcsg2wjq9izr.cloudfront.net/files/97616/products/594370/11.png
-
 2.https://d3pcsg2wjq9izr.cloudfront.net/files/97616/products/594370/11.png
-
-3.https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjhzdOT1JTgAhVMSX0KHQ1uAHMQjRx6BAgBEAU&url=https%3A%2F%2Fscielo.conicyt.cl%2Fscielo.php%3Fscript%3Dsci_arttext%26pid%3DS0718-33052016000400009&psig=AOvVaw0Pckrw2NR01o1y0KrWYXAR&ust=1548908544855788
-
+3.https://cdn.josephjoseph.com/media/catalog/product/cache/4/small_image/af097278c5db4767b0fe9bb92fe21690/t/i/titan-trash-compactor-co1_1_3.jpg
 4. https://www.skyfilabs.com/project-ideas/water-cleaning-boat
 5. https://en.wikipedia.org/wiki/DC_motor
 6. https://en.wikipedia.org/wiki/Actuator
