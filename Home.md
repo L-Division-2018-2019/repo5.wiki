@@ -148,6 +148,7 @@ References:
 1. https://d3pcsg2wjq9izr.cloudfront.net/files/97616/products/594370/11.png
 2.https://d3pcsg2wjq9izr.cloudfront.net/files/97616/products/594370/11.png
 3.https://cdn.josephjoseph.com/media/catalog/product/cache/4/small_image/af097278c5db4767b0fe9bb92fe21690/t/i/titan-trash-compactor-co1_1_3.jpg
+
 4. https://www.skyfilabs.com/project-ideas/water-cleaning-boat
 5. https://en.wikipedia.org/wiki/DC_motor
 6. https://en.wikipedia.org/wiki/Actuator
