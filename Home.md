@@ -18,6 +18,7 @@ Fig.1 Solarino Beach cleaner robot[1]
 2.Rf controlled beach cleaner robot
 
 Collectively these three electrical motors can be wirelessly driven by a radio frequency based remote controller.The main function of beach cleaner robot is to separate the beach sand from the garbage.
+![](https://user-images.githubusercontent.com/46918260/52492859-18385080-2bf0-11e9-9033-19ca007ac358.PNG)
 
 
 ![Rf controlled beach cleaner robot](https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwib9MPC05TgAhVbi3AKHayICooQjRx6BAgBEAU&url=https%3A%2F%2Fbramante-it.com%2Fbeach-cleaning-equipment&psig=AOvVaw1maMlFJ0Hcw9OB7ZpsI53i&ust=1548908374040096)
