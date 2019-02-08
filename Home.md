@@ -49,30 +49,30 @@ Components required to develop Beach Cleaning Boat:
 
 1.DC motor
 
-A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy.[5]
-The working of DC motor is based on the principle that when a current carrying conductor is placed in a magnetic field, it experiences a mechanical force. [5]
+A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy.[4]
+The working of DC motor is based on the principle that when a current carrying conductor is placed in a magnetic field, it experiences a mechanical force. [4]
 
 
 2.Actuator
 
-An actuator is a component of a machine that is responsible for moving and controlling a mechanism or system[6]
-The basic working principle of electric linear actuators is to convert the rotary motion into a linear motion. This conversion of motion is done with the help of a gearbox and a lead screw. These are the two most important electric linear actuator parts.[7]
+An actuator is a component of a machine that is responsible for moving and controlling a mechanism or system[5]
+The basic working principle of electric linear actuators is to convert the rotary motion into a linear motion. This conversion of motion is done with the help of a gearbox and a lead screw. These are the two most important electric linear actuator parts.[6]
 
 3.Switch
 
-A switch is a small control for an electrical device which you use to turn the device on or off.[8]
+A switch is a small control for an electrical device which you use to turn the device on or off.[7]
 
 4.Battery
 
-A battery is an electrochemical cell that can be charged electrically to provide a static potential for power or released electrical charge when needed.[9]
+A battery is an electrochemical cell that can be charged electrically to provide a static potential for power or released electrical charge when needed.[8]
 
 5.Bolt/nut
 
-A nut is a type of fastener with a threaded hole. Nuts are almost always used in conjunction with a mating bolt to fasten multiple parts together. The two partners are kept together by a combination of their threads' friction (with slight elastic deformation), a slight stretching of the bolt, and compression of the parts to be held together.[7] 
+A nut is a type of fastener with a threaded hole. Nuts are almost always used in conjunction with a mating bolt to fasten multiple parts together. The two partners are kept together by a combination of their threads' friction (with slight elastic deformation), a slight stretching of the bolt, and compression of the parts to be held together.[9] 
 
 6.Microcontroller
 
-It is a small computer on a single integrated circuit.[8]
+It is a small computer on a single integrated circuit.[10]
 
 #### 5. Parts used for robot :
 
@@ -85,22 +85,22 @@ It is a small computer on a single integrated circuit.[8]
   <tr>
     <td>Sensor</td>
     <td>Dc Motor</td> 
-    <td>Converts current into mechanical work</td>
+    <td>Converts current into mechanical work[11]</td>
   </tr>
   <tr>
     <td>Battery</td>
     <td>Actuators</td> 
-    <td>Supplies the current and controls the mechanism of the system</td>
+    <td>Supplies the current and controls the mechanism of the system[12]</td>
   </tr>
   <tr>
     <td>Switch</td>
     <td>Propeller</td>
-    <td>Supplies the current and moving of the system</td>
+    <td>Supplies the current and moving of the system[13]</td>
   </tr>
   <tr>
     <td>Microcontroller</td>
     <td>Nut/Bolt</td>
-    <td>Controls the speed of the system and to lock the friction between them</td>
+    <td>Controls the speed of the system and to lock the friction between them[14]</td>
   </tr>
 </table>
 
@@ -148,19 +148,17 @@ References:
 1. https://d3pcsg2wjq9izr.cloudfront.net/files/97616/products/594370/11.png
 2.https://d3pcsg2wjq9izr.cloudfront.net/files/97616/products/594370/11.png
 3.https://cdn.josephjoseph.com/media/catalog/product/cache/4/small_image/af097278c5db4767b0fe9bb92fe21690/t/i/titan-trash-compactor-co1_1_3.jpg
-
-4. https://www.skyfilabs.com/project-ideas/water-cleaning-boat
-5. https://en.wikipedia.org/wiki/DC_motor
-6. https://en.wikipedia.org/wiki/Actuator
-7. https://www.venturemfgco.com/blog/guide-working-electric-linear-actuators/
-8. https://www.collinsdictionary.com/dictionary/english/switch
-9. https://searchmobilecomputing.techtarget.com/definition/battery
-10. https://www.skyfilabs.com/project-ideas/water-cleaning-boat 
-11. https://en.m.wikipedia.org
-12. https://www.engineersgarage.com
-13. https://www.tigertek.com
+4. https://en.wikipedia.org/wiki/DC_motor
+5. https://en.wikipedia.org/wiki/Actuator
+6. https://www.venturemfgco.com/blog/guide-working-electric-linear-actuators/
+7. https://www.collinsdictionary.com/dictionary/english/switch
+8. https://searchmobilecomputing.techtarget.com/definition/battery
+9. https://www.skyfilabs.com/project-ideas/water-cleaning-boat 
+10. https://en.m.wikipedia.org
+11. https://www.engineersgarage.com
+12. https://www.tigertek.com
+13. https://www.elprocus.com
 14. https://www.elprocus.com
-15. https://www.elprocus.com
 
 
 
