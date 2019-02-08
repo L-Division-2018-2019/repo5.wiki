@@ -49,22 +49,22 @@ Components required to develop Beach Cleaning Boat:
 
 1.DC motor
 
-A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy.[4]
-The working of DC motor is based on the principle that when a current carrying conductor is placed in a magnetic field, it experiences a mechanical force. [2]
+A DC motor is any of a class of rotary electrical machines that converts direct current electrical energy into mechanical energy.[5]
+The working of DC motor is based on the principle that when a current carrying conductor is placed in a magnetic field, it experiences a mechanical force. [5]
 
 
 2.Actuator
 
-An actuator is a component of a machine that is responsible for moving and controlling a mechanism or system[3]
-The basic working principle of electric linear actuators is to convert the rotary motion into a linear motion. This conversion of motion is done with the help of a gearbox and a lead screw. These are the two most important electric linear actuator parts.[4]
+An actuator is a component of a machine that is responsible for moving and controlling a mechanism or system[6]
+The basic working principle of electric linear actuators is to convert the rotary motion into a linear motion. This conversion of motion is done with the help of a gearbox and a lead screw. These are the two most important electric linear actuator parts.[7]
 
 3.Switch
 
-A switch is a small control for an electrical device which you use to turn the device on or off.[5]
+A switch is a small control for an electrical device which you use to turn the device on or off.[8]
 
 4.Battery
 
-A battery is an electrochemical cell that can be charged electrically to provide a static potential for power or released electrical charge when needed.[6]
+A battery is an electrochemical cell that can be charged electrically to provide a static potential for power or released electrical charge when needed.[9]
 
 5.Bolt/nut
 
