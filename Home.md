@@ -57,7 +57,7 @@ The working of DC motor is based on the principle that when a current carrying c
 2.Actuator
 
 An actuator is a component of a machine that is responsible for moving and controlling a mechanism or system[5]
-The basic working principle of electric linear actuators is to convert the rotary motion into a linear motion. This conversion of motion is done with the help of a gearbox and a lead screw. These are the two most important electric linear actuator parts.[6]
+The basic working principle of electric linear actuators is to convert the rotary motion into a linear motion. This conversion of motion is done with the help of a gearbox and a lead screw.[6]
 
 3.Switch
 
