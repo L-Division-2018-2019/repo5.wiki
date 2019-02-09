@@ -73,7 +73,7 @@
   </tr>
    <tr>
     <td>Based on the cost of competing products (robot) in the market</td>
-  <td>Cost of the robot should lie between Rs.2000 to Rs.3000.</td>
+  <td>Cost of the robot should lie between Rs.2000 to Rs.4000.</td>
   <tr>
 <tr>
     <td>Based on the weight upto which the  robot can lift.</td>
@@ -149,10 +149,10 @@ Design a robot which collects the waste from the sand,which is easy to operate, 
 2) The robot should not be more than 50cms in height.
 3) It should be able to accommodate waste upto 400gms.
 4) The robot should atleast work for 3 hour continuously.
-5) The cost of the robot should not exceed Rs.2000/-
+5) The cost of the robot should not exceed Rs.4000/-
 
 Problem definition(Version 1.2)
-Design a robot which collects the waste from the sand,which is easy to operate, shock proof, water proof,easily transportable,has longer shelf life and controlled by the user remotely.The weight and height of the robot should not exceed 4kg and 50cms respectively.It should be able to accommodate the waste upto 500gms and work for atleast 3hour continuously using the power source and the cost should not exceed Rs.2000/-
+Design a robot which collects the waste from the sand,which is easy to operate, shock proof, water proof,easily transportable,has longer shelf life and controlled by the user remotely.The weight and height of the robot should not exceed 4kg and 50cms respectively.It should be able to accommodate the waste upto 500gms and work for atleast 3hour continuously using the power source and the cost should not exceed Rs.4000/-
 
 
 
@@ -163,6 +163,6 @@ Design a robot which collects the waste from the sand,which is easy to operate, 
 4) It should be able to perform the actions as directed by the user.
 
 ### 7.Problem definition(Version 1.3)
-Design a robot which collects the waste from the sand,which is easy to operate, shock proof, water proof,easily transportable,has longer shelf life and controlled by the user remotely.The weight and height of the robot should not exceed 4kg and 50cms respectively.It should be able to accommodate the waste upto 500gms and work for atleast 3hour continuously using the power source and the cost should not exceed Rs.2000/-The robot should be able to move as directed by the user remotely and collect the waste and place it on the trash pan by separating it from the sand.
+Design a robot which collects the waste from the sand,which is easy to operate, shock proof, water proof,easily transportable,has longer shelf life and controlled by the user remotely.The weight and height of the robot should not exceed 4kg and 50cms respectively.It should be able to accommodate the waste upto 500gms and work for atleast 3hour continuously and the cost should not exceed Rs.4000/-The robot should be able to move as directed by the user remotely and collect the waste and put it on the trash pan by separating it from the sand.
 
 
