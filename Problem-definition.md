@@ -43,7 +43,7 @@
     </tr>
   <tr>
     <td>What should be the cost limit of the robot?</td>
-    <td>The cost of the robot should not exceed Rs.2000</td>
+    <td>The cost of the robot should not exceed Rs.4000</td>
  </tr>
 <tr>
     <td>Whether the robot should be able to separate the waste from the sand</td>
