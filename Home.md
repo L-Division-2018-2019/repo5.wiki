@@ -10,7 +10,8 @@ No steps has been taken to clean the lake and make it free from sewage .So throu
 
 #### 2.The existing solutions are
 1. Solarino Sand Beach Cleaner Robot
- It is a silent and eco-friendly robot called as Solarino beach cleaner robot.It is totally electrically driven and does not use internal combustion engines but uses electric linear actuators to setup the working depth parameter.
+
+It is a silent and eco-friendly robot called as Solarino beach cleaner robot.It is totally electrically driven and does not use internal combustion engines but uses electric linear actuators to setup the working depth parameter.
 
 ![](https://d3pcsg2wjq9izr.cloudfront.net/files/97616/products/594370/11.png)
 
