@@ -138,8 +138,7 @@
 4) The robot should be able to move on sand.
 5) It should be easily transportable.
 6) The robot should water proof.
-7) It should be shock proof.
-8) The materials used should have longer shelf life.
+
 
 Problem definition(Version 1.1)
 Design a robot which collects the waste from the sand,which is easy to operate, shock proof, water proof,easily transportable,has longer shelf life and controlled by the user remotely.
@@ -163,6 +162,6 @@ Design a robot which collects the waste from the sand,which is easy to operate, 
 4) It should be able to perform the actions as directed by the user.
 
 ### 7.Problem definition(Version 1.3)
-Design a robot which collects the waste from the sand,which is easy to operate, shock proof, water proof,easily transportable,has longer shelf life and controlled by the user remotely.The weight and height of the robot should not exceed 4kg and 50cms respectively.It should be able to accommodate the waste upto 500gms and work for atleast 3hour continuously and the cost should not exceed Rs.4000/-The robot should be able to move as directed by the user remotely and collect the waste and put it on the trash pan by separating it from the sand.
+Design a robot which collects the waste from the sand,which is easy to operate,water proof,easily transportable and controlled by the user remotely.The weight and height of the robot should not exceed 4kg and 50cms respectively.It should be able to accommodate the waste upto 500gms and work for atleast 3hour continuously and the cost should not exceed Rs.4000/-The robot should be able to move as directed by the user remotely and collect the waste and put it on the trash pan by separating it from the sand.
 
 
