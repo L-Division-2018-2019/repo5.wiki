@@ -61,7 +61,8 @@ Steps|User Actions|system Behavior
 Functions|Mean 1|Mean 2|Mean 3
 -|-|-|-
 Motion|Sand slinges wheel||
-|
+||![ssw](https://user-images.githubusercontent.com/46918260/52733778-8f535780-2fe9-11e9-9866-f863563f3843.PNG)
+||
 Collecting waste|Sand comb|Mesh|
 Separator|Mesh gate|Mesh conveyor|
 
