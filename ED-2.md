@@ -59,7 +59,7 @@ Steps|User Actions|system Behavior
 
 
 Functions|Mean 1|Mean 2|Mean 3
-|-|-|-
+-|-|-|-
 Motion|Sand slinges wheel||
 Collecting waste|Sand comb|Mesh|
 Separator|Mesh gate|Mesh conveyor|
