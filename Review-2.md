@@ -23,3 +23,6 @@ Steps|User Actions|system Behavior
 |||* Receive signals
 |||* Place the waste on separator
 |||* Move the waste to trash pan
+
+
+
