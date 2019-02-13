@@ -67,7 +67,8 @@ Collecting waste|Sand comb|Mesh|
 ||![sc](https://user-images.githubusercontent.com/46918260/52733998-1ef90600-2fea-11e9-9f08-eb9a80942e57.PNG)
 ||
 Separator|Mesh gate|Mesh conveyor|
-|||![mc](https://user-images.githubusercontent.com/46918260/52734131-7d25e900-2fea-11e9-9713-cb4e33c8ab36.PNG)
+||![mg](https://user-images.githubusercontent.com/46918260/52734344-f6bdd700-2fea-11e9-8588-6b9a57203f17.PNG)
+|![mc](https://user-images.githubusercontent.com/46918260/52734131-7d25e900-2fea-11e9-9713-cb4e33c8ab36.PNG)
 
 |
 
