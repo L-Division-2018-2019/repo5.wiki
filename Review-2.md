@@ -37,6 +37,9 @@ Steps|User Actions|system Behavior
 
 # Glass Box Representation
 
+![rut](https://user-images.githubusercontent.com/46918260/52710753-20104000-2fb6-11e9-8d6f-38504559b251.PNG)
+
+
 
 
 # Morphological Chart
