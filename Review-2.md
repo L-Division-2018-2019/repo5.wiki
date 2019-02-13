@@ -6,9 +6,13 @@
 ## List of main functions of a sysytem
 
 1.The robot should be able to move.
+
 2.The robot should collect the waste.
+
 3.The robot should place the waste on the separator.
+
 4.The robot should separate the waste from sand.
+
 5.The waste should be put in trash pan.
 
 
