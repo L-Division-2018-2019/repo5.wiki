@@ -17,18 +17,18 @@
 
 
 
- Steps|User Actions|System Behaviour
+ Steps|User Actions|System Behavior
 -|-|-|
-1.|Send Signals
-|||* Receive signal
- ||| * Move as directed
+1.|Operate directions
+|||Receive signal
+ |||Move as directed
 
 
 Collect
 
 Steps|User Actions|System Behavior
 -|-|-|
-1.|Send signals|
+1.|Operate directions|
 ||| Receive signals
 ||| Move its arm
 ||| collect the waste
@@ -37,10 +37,10 @@ Place
 
 Steps|User Actions|system Behavior
 -|-|-|
-1.|Send signals|
-|||* Receive signals
-|||* Place the waste on separator
-|||* Move the waste to trash pan
+1.|Operate directions|
+||| Receive signals
+||| Place the waste on separator
+||| Move the waste to trash pan
 
 
 ## Function Tree
