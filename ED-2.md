@@ -64,6 +64,8 @@ Motion|Sand slinges wheel||
 ||![ssw](https://user-images.githubusercontent.com/46918260/52733778-8f535780-2fe9-11e9-9866-f863563f3843.PNG)
 ||
 Collecting waste|Sand comb|Mesh|
+||![sc](https://user-images.githubusercontent.com/46918260/52733998-1ef90600-2fea-11e9-9f08-eb9a80942e57.PNG)
+||
 Separator|Mesh gate|Mesh conveyor|
 
 
