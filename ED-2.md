@@ -62,7 +62,7 @@ Motion|Sand slinges wheel||
 ||
 Collecting waste|Sand comb|Mesh|
 ||![sc](https://user-images.githubusercontent.com/46918260/52733998-1ef90600-2fea-11e9-9f08-eb9a80942e57.PNG)
-||
+|https://5.imimg.com/data5/IX/YJ/MY-2831226/stainless-steel-meshes-500x500.jpg|
 Separator|Mesh gate|Mesh conveyor|
 ||![mg](https://user-images.githubusercontent.com/46918260/52734344-f6bdd700-2fea-11e9-8588-6b9a57203f17.PNG)|![mc](https://user-images.githubusercontent.com/46918260/52734131-7d25e900-2fea-11e9-9713-cb4e33c8ab36.PNG)
 
