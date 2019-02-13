@@ -52,12 +52,6 @@ Steps|User Actions|system Behavior
 
 ![gls](https://user-images.githubusercontent.com/46918260/52737097-88c8de00-2ff1-11e9-94df-bc6b49ed3d75.PNG)
 
-
-![rut](https://user-images.githubusercontent.com/46918260/52710753-20104000-2fb6-11e9-8d6f-38504559b251.PNG)
-
-
-
-
 # Morphological Chart
 
 
