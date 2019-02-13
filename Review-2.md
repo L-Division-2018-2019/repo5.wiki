@@ -1,54 +1,25 @@
-<table style="width:100%">
-      
-  </tr> 
- <tr>
-    <th>Steps</th>
-    <th>User Actions</th> 
-    <th>System Behaviour</th> 
- 
-  </tr>
-   <tr>
-    <td>1.</td>
-   <td>Send signals</td>
-   <td>* Receive signals</td>
-   <td>* Move as directed</td>
-  </tr>
- </table>
 
-COllect
-<table style="width:100%">
-      
-  </tr> 
- <tr>
-    <th>Steps</th>
-    <th>User Actions</th> 
-    <th>System Behaviour</th> 
- 
-  </tr>
-   <tr>
-    <td>1.</td>
-   <td>Send signals</td>
-   <td>* Receive signals</td>
-   <td>* Move the arm</td>
-  <td>* Collect the waste</td> 
-  </tr>
- </table>
+ Steps|User Actions|System Behaviour
+-|-|-|
+1.|Send Signals
+|||* Receive signal
+ ||| * Move as directed
+
+
+Collect
+
+Steps|User Actions|System Behavior
+-|-|-|
+1.|Send signals|
+|||* Receive signals
+|||* Move its arm
+|||* collect the waste
 
 Place
-<table style="width:100%">
-      
-  </tr> 
- <tr>
-    <th>Steps</th>
-    <th>User Actions</th> 
-    <th>System Behaviour</th> 
- 
-  </tr>
-   <tr>
-    <td>1.</td>
-   <td>Send signals</td>
-   <td>* Receive signals</td>
-   <td> * Place the waste on separator </td>
-  <td>* Move the waste to the trash pan</td> 
-  </tr>
- </table>
+
+Steps|User Actions|system Behavior
+-|-|-|
+1.|Send signals|
+|||* Receive signals
+|||* Place the waste on separator
+|||* Move the waste to trash pan
