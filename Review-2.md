@@ -1,9 +1,17 @@
-# Black Box representation
+## Black Box representation
 
 ![s](https://user-images.githubusercontent.com/46918260/52707429-b0965280-2fad-11e9-8523-fae426851dea.PNG)
 
 
-# List of main functions of a sysytem
+## List of main functions of a sysytem
+
+1.The robot should be able to move.
+2.The robot should collect the waste.
+3.The robot should place the waste on the separator.
+4.The robot should separate the waste from sand.
+5.The waste should be put in trash pan.
+
+
 
  Steps|User Actions|System Behaviour
 -|-|-|
@@ -17,9 +25,9 @@ Collect
 Steps|User Actions|System Behavior
 -|-|-|
 1.|Send signals|
-|||* Receive signals
-|||* Move its arm
-|||* collect the waste
+||| Receive signals
+||| Move its arm
+||| collect the waste
 
 Place
 
@@ -31,11 +39,12 @@ Steps|User Actions|system Behavior
 |||* Move the waste to trash pan
 
 
-# Function Tree
+## Function Tree
 
-![r](https://user-images.githubusercontent.com/46918260/52707232-3f569f80-2fad-11e9-9d6c-065777b9629c.PNG)
+![sn](https://user-images.githubusercontent.com/46918260/52710883-839a6d80-2fb6-11e9-9b81-e52f66743b6a.PNG)
 
-# Glass Box Representation
+
+## Glass Box Representation
 
 ![rut](https://user-images.githubusercontent.com/46918260/52710753-20104000-2fb6-11e9-8d6f-38504559b251.PNG)
 
