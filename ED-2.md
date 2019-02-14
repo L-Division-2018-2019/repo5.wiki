@@ -28,7 +28,7 @@ Collect
 
 Steps|User Actions|System Behavior
 -|-|-|
-1.|Operate directions|
+1.|Operate front,left,back,right|
 ||| Receive signals
 ||| Move its arm
 ||| collect the waste
@@ -37,7 +37,7 @@ Place
 
 Steps|User Actions|system Behavior
 -|-|-|
-1.|Operate directions|
+1.|Operate to place waste on separator|
 ||| Receive signals
 ||| Place the waste on separator
 ||| Move the waste to trash pan
