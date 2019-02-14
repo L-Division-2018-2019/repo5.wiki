@@ -65,6 +65,9 @@ Collecting waste|Sand comb|Rigged claw|Telehandler
 Separator|Mesh gate|Mesh conveyor|
 ||![mg](https://user-images.githubusercontent.com/46918260/52761083-00b9f700-3038-11e9-9efb-36eb41bb9113.PNG)|![mc](https://user-images.githubusercontent.com/46918260/52761006-b0db3000-3037-11e9-8ffa-cd83c39ddd95.PNG)
 
+##Conceptual Design
+
+![ruta](https://user-images.githubusercontent.com/46918260/52762279-edf5f100-303c-11e9-8f87-67e725e888dc.PNG)
 
 
 
