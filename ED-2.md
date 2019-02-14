@@ -58,7 +58,7 @@ Steps|User Actions|system Behavior
 Functions|Mean 1|Mean 2|
 -|-|-
 Motion|Sand slinger wheel|Conveyor (ORF)|
-Collecting waste|Sand comb|hand picking|Rigged claw
+Collecting waste|Sand comb|Rigged claw
 Separator|Mesh gate|Mesh conveyor
 
 
