@@ -55,7 +55,7 @@ Steps|User Actions|system Behavior
 # Morphological Chart
 
 
-Functions|Mean 1|Mean 2|Mean 3
+Functions|Mean 1|Mean 2|
 -|-|-
 Motion|Sand slinger wheel|Conveyor (ORF)|
 Collecting waste|Sand comb|hand picking|Rigged claw
