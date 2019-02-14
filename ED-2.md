@@ -60,6 +60,7 @@ Functions|Mean 1|Mean 2|Mean 3
 Motion|Sand slinger wheel|Conveyor (ORF)|
 ||![ssw](https://user-images.githubusercontent.com/46918260/52760768-bc7a2700-3036-11e9-92d5-bd6a58a68bae.PNG)||
 Collecting waste|Sand comb|Rigged claw|Telehandler
+||![sc](https://user-images.githubusercontent.com/46918260/52760935-678ae080-3037-11e9-941c-70ecf8588dba.PNG)||
 Separator|Mesh gate|Mesh conveyor
 
 
