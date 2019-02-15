@@ -11,6 +11,7 @@ Cost|10
 ## Identified sub systems list
 
 Sl.no|Sub system name
+-|-
 1|move on sand in all directions
 2|collect the waste
 3|Place the waste on separator
