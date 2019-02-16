@@ -12,7 +12,7 @@ Cost|10
 
 Sl.no|Sub system name
 -|-
-1|move on sand in all directions
+1|move on sand as directed
 2|collect the waste
 3|Place the waste on separator
 4|Separate the waste from sand
