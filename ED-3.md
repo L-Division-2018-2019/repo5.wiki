@@ -4,9 +4,9 @@ Objectives|Weightage
 -|-
 Water Proof|7
 Easy to operate|8
-Use of standard parts|9
+Use of standard parts|7
 Collecting the waste|9
-Cost|10
+Cost|8
 
 ## Identified sub systems list
 
