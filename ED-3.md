@@ -8,6 +8,10 @@
 |Easy to operate|7|Datum|++|+|+|
 |Transportable|6|Datum|_|+|+|
 |Water proof|5|Datum|+|+|+|
+|+Score||Datum|28|35|44|
+|-Score||Datum|8|0|0|
+|Total||Datum|20|35|44|
+
 
 
 ##  Assign weightage for the stated objective
