@@ -47,8 +47,8 @@ Collect the waste
 
  Interaction|Locomotion|Place the waste on separator|Separate the waste from the sand|Put the waste in trash pan
 -|-|-|-|-
-Energy Interaction|0|1|0|1
-Data Interaction|0|1|0|1
+Energy Interaction|1|1|0|1
+Data Interaction|1|1|0|1
 Material Interaction|1|1|1|1
 Spatial Interaction||||
 
@@ -57,8 +57,8 @@ Place the waste on separator
 
  Interaction|Locomotion|Collect the waste|Separate the waste from the sand|Put the waste in trash pan
 -|-|-|-|-
-Energy Interaction|0|1|0|1
-Data Interaction|0|1|0|1
+Energy Interaction|1|1|0|1
+Data Interaction|1|1|0|1
 Material Interaction|1|1|1|1
 Spatial Interaction||||
 
