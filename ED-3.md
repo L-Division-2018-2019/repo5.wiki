@@ -37,7 +37,7 @@ Move on sand as directed
 
 Interaction|Collect the waste|Place the waste on separator|Separate the waste from the sand|Put the waste in trash pan
 -|-|-|-|-
-Energy Interaction|1|1|0|1
+Energy Interaction|1|1|1|1
 Data Interaction|1|1|0|1
 Material Interaction|1|1|1|1 
 Spatial Interaction||||
