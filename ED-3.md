@@ -14,11 +14,11 @@
 
 Objectives|Weightage
 -|-
-Water Proof|7
-Easy to operate|8
-Use of standard parts|7
-Collecting the waste|9
-Cost|10
+Collect waste|9
+Remotely used|8
+Easy to operate|7
+Transportable|6
+Water proof|5
 
 ## Identified sub systems list
 
