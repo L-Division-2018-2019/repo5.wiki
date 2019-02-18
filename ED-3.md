@@ -1,3 +1,13 @@
+##Pugh chart
+|Objective|Weightage|Design 1|Design 2|Design 3|Design 4|
+|---------|---------|--------|--------|--------|--------|
+|Collect waste|9|Datum|+|+|++|
+|Remotely used|8|Datum|-|+|+|
+|Easy to operate|7|Datum|++|+|+|
+|Transportable|6|Datum|_|+|+|
+|Water proof|5|Datum|+|+|+|
+
+
 ##  Assign weightage for the stated objective
 
 Objectives|Weightage
