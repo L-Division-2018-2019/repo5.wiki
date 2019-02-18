@@ -24,7 +24,7 @@ Water proof|5
 
 Sl.no|Sub system name
 -|-
-1|move on sand as directed
+1|Locomotion
 2|collect the waste
 3|Place the waste on separator
 4|Separate the waste from sand
@@ -32,7 +32,7 @@ Sl.no|Sub system name
 
 ## Interaction details
 
-Move on sand as directed
+Locomotion
 -
 
 Interaction|Collect the waste|Place the waste on separator|Separate the waste from the sand|Put the waste in trash pan
@@ -45,7 +45,7 @@ Spatial Interaction||||
 Collect the waste
 -
 
- Interaction|Move on sand as directed|Place the waste on separator|Separate the waste from the sand|Put the waste in trash pan
+ Interaction|Locomotion|Place the waste on separator|Separate the waste from the sand|Put the waste in trash pan
 -|-|-|-|-
 Energy Interaction|0|1|0|1
 Data Interaction|0|1|0|1
@@ -55,7 +55,7 @@ Spatial Interaction||||
 Place the waste on separator
 -
 
- Interaction|Move on sand as directed|Collect the waste|Separate the waste from the sand|Put the waste in trash pan
+ Interaction|Locomotion|Collect the waste|Separate the waste from the sand|Put the waste in trash pan
 -|-|-|-|-
 Energy Interaction|0|1|0|1
 Data Interaction|0|1|0|1
@@ -65,7 +65,7 @@ Spatial Interaction||||
 Separate the waste from the sand
 -
 
- Interaction|Move on sand as directed|Collect the waste|Place the waste on separator|Put the waste in trash pan
+ Interaction|Locomotion|Collect the waste|Place the waste on separator|Put the waste in trash pan
 -|-|-|-|-
 Energy Interaction|0|0|0|0
 Data Interaction|0|0|0|0
@@ -75,7 +75,7 @@ Spatial Interaction||||
 Put the waste in trash pan
 -
 
- Interaction|Move on sand as directed|Collect the waste|Place the waste on separator|Separate the waste from the sand
+ Interaction|Locomotion|Collect the waste|Place the waste on separator|Separate the waste from the sand
 -|-|-|-|-
 Energy Interaction|0|0|0|0
 Data Interaction|0|0|0|0
