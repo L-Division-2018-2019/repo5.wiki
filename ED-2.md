@@ -1,6 +1,5 @@
 ## Black Box representation
 
-![s](https://user-images.githubusercontent.com/46918260/52707429-b0965280-2fad-11e9-8523-fae426851dea.PNG)
 
 
 ## List of main functions of a sysytem
