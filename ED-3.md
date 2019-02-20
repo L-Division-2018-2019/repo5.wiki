@@ -1,16 +1,17 @@
 
 ## Pugh chart
 
-|Objective|Weightage|Design 1|Design 2|Design 3|Design 4|
-|---------|---------|--------|--------|--------|--------|
-|Collect waste|9|Datum|+|+|++|
-|Remotely used|8|Datum|-|+|+|
-|Easy to operate|7|Datum|++|+|+|
-|Transportable|6|Datum|_|+|+|
-|Water proof|5|Datum|+|+|+|
-|+Score||Datum|28|35|44|
-|-Score||Datum|8|0|0|
-|Total||Datum|20|35|44|
+|Objective|Weightage|Design 1|Design 2|Design 3|Design 4|Design 5|
+|---------|---------|--------|--------|--------|--------|--------|
+|Collect waste|10|-|+|+|Datum|+
+|Remotely used|7|+|+|+|Datum|+
+|Easy to operate|8|+|-|+|Datum|0
+|Easy to carry|7|0|+|-|Datum|-
+|Water proof|6|0|+|+|Datum|-
+|Cost|8|-|--|-|Datum|-
+|+Score||15|30|31|0|24
+|-Score||18|24|15|0|14
+|Total||-3|6|16|0|10
 
 
 
