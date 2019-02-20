@@ -1,3 +1,13 @@
+##  Assign weightage for the stated objective
+
+Objectives|Weightage
+-|-
+Collect waste|9
+Remotely used|8
+Easy to operate|7
+Transportable|6
+Water proof|5
+
 
 ## Pugh chart
 
@@ -53,15 +63,6 @@ Design No|Objectives|Score given|Justification|
 
 
 
-##  Assign weightage for the stated objective
-
-Objectives|Weightage
--|-
-Collect waste|9
-Remotely used|8
-Easy to operate|7
-Transportable|6
-Water proof|5
 
 ## Identified sub systems list
 
@@ -83,7 +84,7 @@ Interaction|Collect the waste|Place the waste on separator|Separate the waste fr
 Energy Interaction|1|1|1|1
 Data Interaction|1|1|0|1
 Material Interaction|1|1|1|1 
-Spatial Interaction||||
+Spatial Interaction|1|0|0|0
 
 Collect the waste
 -
@@ -93,7 +94,7 @@ Collect the waste
 Energy Interaction|1|1|0|1
 Data Interaction|1|1|0|1
 Material Interaction|1|1|1|1
-Spatial Interaction||||
+Spatial Interaction|1|1|0|0
 
 Place the waste on separator
 -
@@ -103,7 +104,7 @@ Place the waste on separator
 Energy Interaction|1|1|0|1
 Data Interaction|1|1|0|1
 Material Interaction|1|1|1|1
-Spatial Interaction||||
+Spatial Interaction|0|1|0|1
 
 Separate the waste from the sand
 -
@@ -113,7 +114,7 @@ Separate the waste from the sand
 Energy Interaction|0|0|0|0
 Data Interaction|0|0|0|0
 Material Interaction|1|1|1|1
-Spatial Interaction||||
+Spatial Interaction|0|0|0|0
 
 Put the waste in trash pan
 -
@@ -123,4 +124,4 @@ Put the waste in trash pan
 Energy Interaction|0|0|0|0
 Data Interaction|0|0|0|0
 Material Interaction|1|1|1|1
-Spatial Interaction||||
+Spatial Interaction|0|0|1|0
