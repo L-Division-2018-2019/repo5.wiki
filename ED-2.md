@@ -51,6 +51,8 @@ Steps|User Actions|system Behavior
 ## Glass Box Representation
 
 
+![devare](https://user-images.githubusercontent.com/46897999/53110676-84587400-3561-11e9-84ae-21ae4758cd77.PNG)
+
 
 
 # Morphological Chart
