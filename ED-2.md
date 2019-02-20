@@ -50,7 +50,7 @@ Steps|User Actions|system Behavior
 
 ## Glass Box Representation
 
-![yappa](https://user-images.githubusercontent.com/46918260/52762005-bf2b4b00-303b-11e9-84fe-5d46ff366082.PNG)
+
 
 
 # Morphological Chart
