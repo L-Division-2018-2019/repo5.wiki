@@ -63,6 +63,8 @@ Design No|Objectives|Score given|Justification|
 
 ## Selected design
 
+![design3](https://user-images.githubusercontent.com/46918260/53137140-9eb54080-35a7-11e9-9c0e-56befae2409d.PNG)
+
 
 ## Identified list of sub systems
 
