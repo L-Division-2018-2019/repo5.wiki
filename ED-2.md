@@ -77,4 +77,4 @@ Design 1
 
 Design 2
 
-![Uploading design2.PNG…]()
+![design2](https://user-images.githubusercontent.com/46918260/53137054-4ed67980-35a7-11e9-84e8-067fa7ae7593.PNG)
