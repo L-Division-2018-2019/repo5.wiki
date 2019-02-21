@@ -108,6 +108,8 @@ Data Interaction|1|1|0|1
 Material Interaction|1|1|1|1
 Spatial Interaction|0|1|0|1
 
+Explanation: This system interacts with locomotion through Energy,data,material interactions. When the robot is moving, the signals are passed through which it collects the waste i.e material interaction.
+
 Separate the waste from the sand
 -
 
