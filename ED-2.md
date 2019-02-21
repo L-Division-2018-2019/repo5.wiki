@@ -78,3 +78,7 @@ Design 1
 Design 2
 
 ![design2](https://user-images.githubusercontent.com/46918260/53137054-4ed67980-35a7-11e9-84e8-067fa7ae7593.PNG)
+
+Design 3
+
+![design3](https://user-images.githubusercontent.com/46918260/53137140-9eb54080-35a7-11e9-9c0e-56befae2409d.PNG)
