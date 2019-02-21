@@ -1,4 +1,4 @@
-##  Assign weightage for the stated objective
+##  Weights assigned to prioritized objectives 
 
 Objectives|Weightage
 -|-
@@ -23,7 +23,7 @@ Water proof|5
 |-Score||18|24|15|0|14
 |Total||-3|6|16|0|10
 
-## Justification
+## Justification to Pugh chart
 
 Design No|Objectives|Score given|Justification|
 -|-|-|-|
@@ -61,10 +61,10 @@ Design No|Objectives|Score given|Justification|
 ||Water proof|-6|It cannot be used during rainy season
 ||Cost|-8|The mesh conveyor belt used is long in length so it costs more than datum
 
+## Selected design
 
 
-
-## Identified sub systems list
+## Identified list of sub systems
 
 Sl.no|Sub system name
 -|-
@@ -74,7 +74,7 @@ Sl.no|Sub system name
 4|Separate the waste from sand
 5|Put the waste in trash pan
 
-## Interaction details
+## System Interaction details table
 
 Locomotion
 -
