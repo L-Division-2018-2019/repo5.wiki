@@ -87,6 +87,7 @@ Energy Interaction|1|1|1|1
 Data Interaction|1|1|0|1
 Material Interaction|1|1|1|1 
 Spatial Interaction|1|0|0|0
+Explanation: Locomotion interacts through energy with all the subsystem because it will operate only when electrical 
 
 Collect the waste
 -
