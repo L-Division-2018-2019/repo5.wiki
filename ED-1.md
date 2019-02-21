@@ -145,7 +145,7 @@ Design a robot which collects the waste from the sand,which is easy to operate, 
   
 ### 5.List of Constraints:-
 1) The weight of the robot should not exceed 4kg.
-2) The robot should not be more than 50cms in height.
+2) The robot should not be more than 100cms in height.
 3) It should be able to accommodate waste upto 400gms.
 4) The robot should atleast work for 3 hour continuously.
 5) The cost of the robot should not exceed Rs.4000/-
@@ -157,8 +157,7 @@ Design a robot which collects the waste from the sand,which is easy to operate, 
 
 ### 6.List of Functions:-
 1) The robot should collect the waste
-2) It should  separate the waste collected from sand.
-3) It should place the collected waste in the trash pan.
+2) It should place the collected waste in the trash pan.
 4) It should be able to perform the actions as directed by the user.
 
 ### 7.Problem definition(Version 1.3)
