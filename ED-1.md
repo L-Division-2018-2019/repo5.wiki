@@ -137,7 +137,7 @@
 3) The robot should be easy to operate.
 4) The robot should be able to move on sand.
 5) It should be easily transportable.
-6) The robot should water proof.
+
 
 
 Problem definition(Version 1.1)
