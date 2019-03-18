@@ -72,7 +72,7 @@ Sl.no|Sub system name
 -|-
 1|Locomotion
 2|collect the waste
-3|Place the waste on separator
+3|Place the waste on separator 
 4|Separate the waste from sand
 5|Put the waste in trash pan
 
