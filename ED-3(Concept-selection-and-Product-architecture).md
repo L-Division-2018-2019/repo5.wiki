@@ -17,7 +17,6 @@ Transportable|6
 |Remotely used|7|+|+|+|Datum|+
 |Easy to operate|8|+|-|+|Datum|0
 |Easy to carry|7|0|+|-|Datum|-
-|Water proof|6|0|+|+|Datum|-
 |Cost|8|-|--|-|Datum|-
 |+Score||15|30|31|0|24
 |-Score||18|24|15|0|14
