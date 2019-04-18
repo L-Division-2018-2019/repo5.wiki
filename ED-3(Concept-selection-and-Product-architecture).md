@@ -82,6 +82,7 @@ Energy Interaction|1|1|1|1
 Data Interaction|1|1|0|1
 Material Interaction|1|1|1|1 
 Spatial Interaction|1|0|0|0
+
 Explanation: Locomotion interacts through energy with all the subsystem because it will operate only when electrical signals are given. Even it will interact through material point of view(waste) with all the subsystems.
 
 Collect the waste
@@ -93,6 +94,7 @@ Energy Interaction|1|1|0|1
 Data Interaction|1|1|0|1
 Material Interaction|1|1|1|1
 Spatial Interaction|1|1|0|0
+
 Explanation: Collect the waste has energy interaction with all the subsystems except separate the waste from the sand because as it is not necessary to pass the electrical signals. But it will have material interaction with all the subsystems.
 
 Place the waste on separator
@@ -116,6 +118,7 @@ Energy Interaction|0|0|0|0
 Data Interaction|0|0|0|0
 Material Interaction|1|1|1|1
 Spatial Interaction|0|0|0|0
+
 Explanation: Separate the waste from the sand will not have energy interaction with any subsystem, because electrical signals are not required to separate the waste from the sand. But it will have material interaction with all the subsystem.
 
 Put the waste in trash pan
@@ -127,5 +130,6 @@ Energy Interaction|0|0|0|0
 Data Interaction|0|0|0|0
 Material Interaction|1|1|1|1
 Spatial Interaction|0|0|1|0
+
 Explanation: Put the waste in trash pan will not have energy interaction with any subsystem, because electrical signals are not required to separate the waste from the sand. But it will have material interaction with all the subsystem.
 
