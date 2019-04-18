@@ -6,7 +6,7 @@ Collect waste|9
 Remotely used|8
 Easy to operate|7
 Transportable|6
-Water proof|5
+
 
 
 ## Pugh chart
