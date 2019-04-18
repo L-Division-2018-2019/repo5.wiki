@@ -30,7 +30,6 @@ Design No|Objectives|Score given|Justification|
 ||Remotely used|7|It can be controlled through remote
 ||Easy to operate|8|Operation of model involves only controlling the robot directions so it is easy to operate
 ||Easy to carry|0|As compared to datum there is no difference in objective
-||Water proof|0|As compared to datum there is no difference in objective
 ||Cost|-8|The conveyor belt used is longer in length so it costs more than the datum
 
 Design No|Objectives|Score given|Justification|
@@ -39,7 +38,6 @@ Design No|Objectives|Score given|Justification|
 ||Remotely used|7|It can be controlled through remote
 ||Easy to operate|-8|It involves more buttons as a result it is more complicated to operate
 ||Easy to carry|7|It is compact in size compared to datum
-||Water proof|6|It can even work during rainy season
 ||Cost|-16|Motors used are more, hence it will be expensive
 
 Design No|Objectives|Score given|Justification|
@@ -48,7 +46,6 @@ Design No|Objectives|Score given|Justification|
 ||Remotely used|7|It can be controlled through remote
 ||Easy to operate|8|Operation of model involves only controlling the robot directions so it is easy to operate
 ||Easy to carry|-7|It is not compact in nature
-||Water proof|6|It can even work during rainy season
 ||Cost|-8|Wheels and conveyor belt used are large in size 
 
 Design No|Objectives|Score given|Justification|
@@ -57,7 +54,6 @@ Design No|Objectives|Score given|Justification|
 ||Remotely used|7|It can be controlled through remote
 ||Easy to operate|0|As compared to datum there is no either complexity or easiness in robot to operate
 ||Easy to carry|7|It is not compact in nature
-||Water proof|-6|It cannot be used during rainy season
 ||Cost|-8|The mesh conveyor belt used is long in length so it costs more than datum
 
 ## Selected design
