@@ -21,6 +21,7 @@
 
 ##i)3D IMAGE
 
+![convu](https://user-images.githubusercontent.com/46897999/56473722-c2541480-648c-11e9-894c-46bfbbd3782f.PNG)
 
 
 ##ii)Flow chart
