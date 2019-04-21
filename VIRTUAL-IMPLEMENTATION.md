@@ -26,6 +26,7 @@
 
 ##ii)Flow chart
 
+![Screenshot (35)](https://user-images.githubusercontent.com/46897999/56473749-1eb73400-648d-11e9-8f81-67199e1f042c.png)
 
 
 ##iii)Circuit diagram
