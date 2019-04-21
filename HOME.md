@@ -2,7 +2,7 @@
 
 ### Group Members
 
-#### i)Sanjana Kambar - 01FE18BCS190 - 1229
-#### ii)Ruta Patil - 01FE18BCS179 - 1218
-#### iii)Sanjana Shetti - 01FE18BCS191 - 1230
-#### iv)Amit Rajput - 01FE18BEE190 - 1254
+#### i)SANJANA KAMBAR - 01FE18BCS190 - 1229
+#### ii)RUTA PATIL - 01FE18BCS179 - 1218
+#### iii)SANJANA SHETTI - 01FE18BCS191 - 1230
+#### iv)AMIT RAJPUT - 01FE18BEE190 - 1254
