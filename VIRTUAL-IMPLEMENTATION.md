@@ -1,56 +1,46 @@
-###1)Locomotion
+# 1)Locomotion
 
-##i)3D IMAGE
-
-
-##ii)Flow chart
+## i)3D IMAGE
 
 
-##iii)Circuit diagram
+## ii)Flow chart
+
+
+## iii)Circuit diagram
 
 
 
-##iv)Bill Of Materials
-
-
+## iv)Bill Of Materials
 
 
 
 
-2)Conveyor belt
 
-##i)3D IMAGE
+
+# 2)Conveyor belt
+
+## i)3D IMAGE
 
 ![convu](https://user-images.githubusercontent.com/46897999/56473722-c2541480-648c-11e9-894c-46bfbbd3782f.PNG)
 
 
-##ii)Flow chart
+## ii)Flow chart
 
 ![Screenshot (35)](https://user-images.githubusercontent.com/46897999/56473749-1eb73400-648d-11e9-8f81-67199e1f042c.png)
 
 
-##iii)Circuit diagram
-
+## iii)Circuit diagram
+ 
 ![ni](https://user-images.githubusercontent.com/46897999/56473739-f92a2a80-648c-11e9-8d4f-41224791e1bc.jpg)
 
 
-##iv)Bill Of Materials
+## iv)Bill Of Materials
 
 
 
-###3)Collection of waste
+# 3)Collection of waste
 
-##i)3D IMAGE
+## i)3D IMAGE
 
-
-
-##ii)Flow chart
-
-
-
-##iii)Circuit diagram
-
-
-
-##iv)Bill Of Materials
+## iv)Bill Of Materials
 
