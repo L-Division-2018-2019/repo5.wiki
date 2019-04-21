@@ -30,6 +30,7 @@
 
 ##iii)Circuit diagram
 
+![ni](https://user-images.githubusercontent.com/46897999/56473739-f92a2a80-648c-11e9-8d4f-41224791e1bc.jpg)
 
 
 ##iv)Bill Of Materials
