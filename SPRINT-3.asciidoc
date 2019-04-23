@@ -1,1 +1,11 @@
 Building Phase
+
+Subsystem Name:
+
+Fabrication plan:
+
+Interaction Aspect Details
+
+Program :
+
+Build System View :
