@@ -5,7 +5,8 @@ Subsystem Name: Locomotion
 
 Fabrication plan: 
 
-|-|-|-|
+-|-|-
+
 |      Part.   |Dimensions|Fabrication plan.  |
 |Iron Screw Rod| -------  |Cutting            |
 |Foam Sheet.   |--------  |Cutting and sanding|
