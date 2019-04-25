@@ -12,6 +12,7 @@
 
 ### iv)Bill Of Materials
 
+![bom_snipped](https://user-images.githubusercontent.com/46918260/56745350-d010df00-6797-11e9-8acb-5bfbf6b39241.PNG)
 
 
 
