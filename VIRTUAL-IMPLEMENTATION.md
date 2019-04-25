@@ -2,6 +2,8 @@
 
 ### i)3D IMAGE
 
+![3D](https://user-images.githubusercontent.com/46918260/56746632-35fe6600-679a-11e9-8233-e494daf0d250.PNG)
+
 
 ### ii)Flow chart
 
