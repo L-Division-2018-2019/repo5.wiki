@@ -6,6 +6,10 @@
 ### ii)Flow chart
 
 
+![flow](https://user-images.githubusercontent.com/46918260/56746198-5da0fe80-6799-11e9-898d-37e24896940e.PNG)
+
+
+
 ### iii)Circuit diagram
 
 ![circuit_snippeed](https://user-images.githubusercontent.com/46918260/56745772-98566700-6798-11e9-919a-5570b24eca7e.PNG)
