@@ -6,6 +6,8 @@
 
 ## 2)Flowchart 
 
+![flow](https://user-images.githubusercontent.com/46918260/56746967-cdfc4f80-679a-11e9-9dfb-5c2da1d5d84a.PNG)
+
 
 ## 3)Circuit Diagram
 
