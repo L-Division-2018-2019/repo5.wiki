@@ -8,6 +8,7 @@
 
 ### iii)Circuit diagram
 
+![circuit_snippeed](https://user-images.githubusercontent.com/46918260/56745588-4877a000-6798-11e9-89dc-e14e90a2849f.PNG)
 
 
 ### iv)Bill Of Materials
