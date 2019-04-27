@@ -1,15 +1,15 @@
 ### Building Phase: 
-This phase includes the building of chasis along with fixing of motors and wheels
+This phase includes the making of conveyor along with fixing of motor.
 
-Subsystem Name: Locomotion
+Subsystem Name: conveyor movement
 
 Fabrication plan: 
 
 |Part            |Dimensions|  Fabrication plan   |
 |----------------|----------|---------------------|
-|Iron Screw Rod  |     -    |  Cutting            |
-|Foam Sheet      |     -    |  Cutting and sanding|
-|Nuts and bolts  |     -    |        -            |
+|bicycle seat cover | -|Cutting  and joining|
+|Aluminium Sheet | - |Cutting and sanding|
+
 
 Interaction Aspect Details
 
