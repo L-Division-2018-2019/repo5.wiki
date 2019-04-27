@@ -1,1 +1,1 @@
-A
+Our need statement is beach cleaning robot. As this statement tells itself the meaning of cleaning the beach. The main identified problem in this statement is to clean the seashore. For this we need to build a robot which will help in cleaning the beach.
