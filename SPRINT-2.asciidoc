@@ -8,11 +8,10 @@ Fabrication plan:
 |Part            |Dimensions|  Fabrication plan   |
 |----------------|----------|---------------------|
 |bicycle seat cover | -|Cutting  and joining|
-|Aluminium Sheet | - |Cutting and sanding|
+|Aluminium Sheet | - |Cutting and fixing on seat cover|
 
 
 Interaction Aspect Details
-
 
 
 Program : 
@@ -20,8 +19,3 @@ Program :
 
 Build System View :
  
-Functions|Mean 1|Mean 2|Mean 3
-
--|-|-|-
-
-Motion|Sand slinger wheel|Conveyor (ORF)|
