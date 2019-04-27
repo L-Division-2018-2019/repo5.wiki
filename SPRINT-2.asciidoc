@@ -18,4 +18,10 @@ Interaction Aspect Details
 Program : 
 
 
-Build System View : 
+Build System View :
+ 
+Functions|Mean 1|Mean 2|Mean 3
+
+-|-|-|-
+
+Motion|Sand slinger wheel|Conveyor (ORF)|
