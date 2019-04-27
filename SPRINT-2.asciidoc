@@ -1,11 +1,21 @@
-Building Phase
+### Building Phase: 
+This phase includes the building of chasis along with fixing of motors and wheels
 
-Subsystem Name:
+Subsystem Name: Locomotion
 
-Fabrication plan:
+Fabrication plan: 
+
+|Part            |Dimensions|  Fabrication plan   |
+|----------------|----------|---------------------|
+|Iron Screw Rod  |     -    |  Cutting            |
+|Foam Sheet      |     -    |  Cutting and sanding|
+|Nuts and bolts  |     -    |        -            |
 
 Interaction Aspect Details
 
-Program :
 
-Build System View :
+
+Program : 
+
+
+Build System View : 
