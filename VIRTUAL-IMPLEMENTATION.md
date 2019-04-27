@@ -55,5 +55,8 @@
 
 ![trash](https://user-images.githubusercontent.com/46897999/56473831-acdfea00-648e-11e9-85d5-74ab909481d2.PNG)
 
+### Bill of Materials
+
+![sanjaa](https://user-images.githubusercontent.com/46897999/56851936-5b25dc80-6932-11e9-97a9-cf813f23036a.PNG)
 
 
