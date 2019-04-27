@@ -45,6 +45,8 @@
 
 ### iv)Bill Of Materials
 
+![rutaholas](https://user-images.githubusercontent.com/46897999/56851826-13528580-6931-11e9-868f-37b8c8049eaf.PNG)
+
 
 
 ## 3)Collection of waste
