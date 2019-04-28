@@ -5,8 +5,6 @@ Subsystem Name: collecting waste
 
 Fabrication plan: 
 
-|Part            |Dimensions|  Fabrication plan   |
-|----------------|----------|---------------------|
-|Foam Sheet | - |Cutting and joining |
 
+![laast](https://user-images.githubusercontent.com/46897999/56864597-fd50cd80-69e1-11e9-9743-c2bff92e8126.PNG)
 
