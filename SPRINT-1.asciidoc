@@ -96,4 +96,3 @@ void loop() {
 
 Build System View : 
 
-![djaj](https://user-images.githubusercontent.com/46897999/56863651-b7423c80-69d6-11e9-9017-0e1f84fcdf2c.jpeg)
