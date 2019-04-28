@@ -7,10 +7,7 @@ Fabrication plan:
 
 ![sumne](https://user-images.githubusercontent.com/46897999/56863884-9f1fec80-69d9-11e9-96ee-3b326c2ae0aa.PNG)
 
-
-
 Program : 
-
 
 void setup()
 
