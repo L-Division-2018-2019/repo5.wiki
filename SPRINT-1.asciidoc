@@ -21,7 +21,9 @@ Program :
  pinMode(4,OUTPUT);
  pinMode(7,OUTPUT);
  pinMode(8,OUTPUT);
- }
+                            // put your setup code here, to run once:
+}
+
 void loop() {
   char data;
   data=Serial.read();
@@ -39,7 +41,8 @@ void loop() {
     digitalWrite(9,HIGH);                     //6-LEFT 
     digitalWrite(3,LOW);                      //8-BELT OFF
     digitalWrite(4,LOW);                      //7-RIGHT
-    delay(500);                                                       
+    delay(500); 
+                                                       
   }
   if(data=='7')
   {
@@ -48,7 +51,8 @@ void loop() {
     digitalWrite(3,HIGH);
     digitalWrite(4,LOW);
     delay(500);                                                             
-  }                                                                                              
+  }
+                                                                                                 
   if(data=='5')                              
   {                                           
   digitalWrite(5,HIGH);                       
@@ -57,6 +61,7 @@ void loop() {
   digitalWrite(4,HIGH);
   delay(500);
   }
+  
   if(data=='4')
   {
   digitalWrite(5,HIGH);
@@ -83,8 +88,8 @@ void loop() {
     digitalWrite(8,HIGH); 
     digitalWrite(9,LOW);              
   }
+  
 }+
-
 
 
 
