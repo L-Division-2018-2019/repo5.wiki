@@ -15,6 +15,7 @@ Program :
 void setup()
 
 {
+
  Serial.begin(9600);
 
  pinMode(5,OUTPUT);
@@ -32,7 +33,9 @@ void setup()
 }
 
 void loop() 
+
 {
+
   char data;
 
   data=Serial.read();
@@ -43,14 +46,14 @@ void loop()
   digitalWrite(9,LOW);
   digitalWrite(3,LOW);
   digitalWrite(4,HIGH);
-  delay(500);                                 //1-START
-  }                                           //2-STOP 
-  if(data=='6')                               //3-BELT ON
-  {                                           //5-REVERSE
-    digitalWrite(5,LOW);                      //4-FORWARD
-    digitalWrite(9,HIGH);                     //6-LEFT 
-    digitalWrite(3,LOW);                      //8-BELT OFF
-    digitalWrite(4,LOW);                      //7-RIGHT
+  delay(500);                                 
+  }                                           
+  if(data=='6')                               
+  {                                           
+    digitalWrite(5,LOW);                      
+    digitalWrite(9,HIGH);                     
+    digitalWrite(3,LOW);                   
+    digitalWrite(4,LOW);                      
     delay(500); 
                                                        
   }
@@ -88,17 +91,7 @@ void loop()
   digitalWrite(4,LOW);                                                       
   delay(500);
   }  
-  if(data=='8')
-  {
-    digitalWrite(8,LOW); 
-    digitalWrite(9,LOW);              
-  }
-  if(data=='3')
-  {
-    digitalWrite(8,HIGH); 
-    digitalWrite(9,LOW);              
-  }
-  
+    
 }+
 
 
