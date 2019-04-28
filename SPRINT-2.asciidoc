@@ -5,7 +5,7 @@ Subsystem Name: conveyor movement
 
 Fabrication plan: 
 
-![eooo](https://user-images.githubusercontent.com/46897999/56864485-81a25100-69e0-11e9-8a84-7604bd0ee61c.PNG)
+image::![eooo](https://user-images.githubusercontent.com/46897999/56864485-81a25100-69e0-11e9-8a84-7604bd0ee61c.PNG)[table]
 
 
 Program : 
