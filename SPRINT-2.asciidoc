@@ -10,18 +10,27 @@ Fabrication plan:
 
 Program : 
 
++
+void setup()
 
-+void setup()
 {
+
  Serial.begin(9600);
- pinMode(7,OUTPUT);
+
+  pinMode(7,OUTPUT);
+
  pinMode(8,OUTPUT);
                             // put your setup code here, to run once:
 }
 
-void loop() {
+void loop() 
+
+{
+
   char data;
-  data=Serial.read();                                                       
+
+  data=Serial.read();
+
   if(data=='8')
   {
     digitalWrite(8,LOW); 
@@ -34,7 +43,6 @@ void loop() {
   }
   
 }+
-
 
 Build System View :
  
