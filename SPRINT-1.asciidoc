@@ -5,7 +5,7 @@ Subsystem Name: Locomotion
 
 Fabrication plan: 
 
-![sumne](https://user-images.githubusercontent.com/46897999/56863884-9f1fec80-69d9-11e9-96ee-3b326c2ae0aa.PNG)
+image::![sumne](https://user-images.githubusercontent.com/46897999/56863884-9f1fec80-69d9-11e9-96ee-3b326c2ae0aa.PNG)[sprint1]
 
 Program : 
 
@@ -89,4 +89,4 @@ void loop()
 
 Build System View : 
 
-![djaj](https://user-images.githubusercontent.com/46897999/56863677-1a33d380-69d7-11e9-8f61-10bb0f92dd55.jpeg)
+image::![djaj](https://user-images.githubusercontent.com/46897999/56863677-1a33d380-69d7-11e9-8f61-10bb0f92dd55.jpeg)[build_view]
