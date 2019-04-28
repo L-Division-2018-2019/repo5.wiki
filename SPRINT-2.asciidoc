@@ -5,13 +5,7 @@ Subsystem Name: conveyor movement
 
 Fabrication plan: 
 
-|Part            |Dimensions|  Fabrication plan   |
-|----------------|----------|---------------------|
-|bicycle seat cover | -|Cutting  and joining|
-|Aluminium Sheet | - |Cutting and fixing on seat cover|
-
-
-Interaction Aspect Details
+![eooo](https://user-images.githubusercontent.com/46897999/56864020-3c2f5500-69db-11e9-9639-bdd53ec90d66.PNG)
 
 
 Program : 
