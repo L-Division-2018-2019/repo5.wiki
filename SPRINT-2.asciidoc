@@ -5,7 +5,7 @@ Subsystem Name: conveyor movement
 
 Fabrication plan: 
 
-image::![eooo](https://user-images.githubusercontent.com/46897999/56864485-81a25100-69e0-11e9-8a84-7604bd0ee61c.PNG)[table]
+[eooo](https://user-images.githubusercontent.com/46897999/56864485-81a25100-69e0-11e9-8a84-7604bd0ee61c.PNG)
 
 
 Program : 
@@ -46,4 +46,4 @@ void loop()
 
 Build System View :
  
-image::![imagee](https://user-images.githubusercontent.com/46897999/56864503-d3e37200-69e0-11e9-860f-578e5aa2580c.jpeg)[build_view]
+[imagee](https://user-images.githubusercontent.com/46897999/56864503-d3e37200-69e0-11e9-860f-578e5aa2580c.jpeg)
