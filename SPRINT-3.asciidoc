@@ -1,5 +1,6 @@
 ### Building Phase: 
 This phase includes the mechanism of collecting the waste
+
 Subsystem Name: collecting waste
 
 Fabrication plan: 
@@ -9,11 +10,3 @@ Fabrication plan:
 |Foam Sheet | - |Cutting and joining |
 
 
-Interaction Aspect Details
-
-
-Program : 
-
-
-Build System View :
- 
