@@ -1,1 +1,3 @@
 Working
+
+As the conveyor belt rotates and ascends towards the trash pan wastes are been dumped into the trash pan. This is the third sprint of our Beach cleaning robot.
