@@ -1,3 +1,4 @@
-Our need statement is beach cleaning robot. As this statement tells itself the meaning of cleaning the beach. The main identified problem in this statement is to clean the seashore. For this we need to build a robot which will help in cleaning the beach. The constraints to build a robot are: it should work for minimum 3 hrs, it should be remotely used, the total weight of the robot should not exceed 3 kg and it should be user friendly.
-
-Considering all those constraints and main objective we built a robot which will collect the waste from the sand. As a result of which the beach will remain  cleaned. 
+Our need statement is beach cleaning robot. As this statement tells itself the meaning of cleaning the beach. The main identified problem in this statement is to clean the seashore. For this we need to build a robot which will help in cleaning the beach. The considerations for building this bot are: the bot should be controlled remotely by the user and should be able to pick the waste and dump into the trash pan. The bot should be user friendly. The bot should be able to work atleast for 3 hours and should be able to pick the waste of atleast 50 gms.
+      
+     Taking all this into considerations our beach cleaning robot is been built.
+ 
