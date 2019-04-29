@@ -1,4 +1,4 @@
 Our need statement is beach cleaning robot. As this statement tells itself the meaning of cleaning the beach. The main identified problem in this statement is to clean the seashore. For this we need to build a robot which will help in cleaning the beach. The considerations for building this bot are: the bot should be controlled remotely by the user and should be able to pick the waste and dump into the trash pan. The bot should be user friendly. The bot should be able to work atleast for 3 hours and should be able to pick the waste of atleast 50 gms.
       
-     Taking all this into considerations our beach cleaning robot is been built.
+Taking all this into considerations our beach cleaning robot is been built.
  
