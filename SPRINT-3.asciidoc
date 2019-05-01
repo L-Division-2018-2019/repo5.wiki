@@ -1,7 +1,13 @@
 ### Building Phase: 
-This phase includes the mechanism of collecting the waste
+This phase includes the storing of waste in suitable place dumped by the conveyor in it.
 
 Subsystem Name: collecting waste
+
+Interaction Aspect Details:
+
+1.Sprint 1 that is the chasis will allow the trash pan to be held in the place it needs to be.
+2.Sprint 2 will collect all the waste through its clamps and dumps the waste temporarily in the trash pan.
+ 
 
 Fabrication plan: 
 
