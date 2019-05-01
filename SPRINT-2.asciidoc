@@ -1,7 +1,7 @@
 ### Building Phase: 
 This phase includes the making of conveyor along with fixing of motor.
 
-Subsystem Name: conveyor movement
+Subsystem Name: Collection of waste.
 
 Fabrication plan: 
 
@@ -43,6 +43,13 @@ void loop()
   }
   
 }+
+
+Interaction Aspect Details:
+Sprint 2 is the collection of waste that is carried out by a conveyor belt which has suitable clamps held on it.
+
+1.Sprint 1 acts a supporting agent for the collection of waste as the conveyor belt is held on its place by the chasis.
+2.Sprint 3 will hold all the waste dumped by the conveyor belt into it.
+
 
 Build System View :
  
