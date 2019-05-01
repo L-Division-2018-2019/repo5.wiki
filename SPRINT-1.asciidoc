@@ -90,6 +90,7 @@ Interaction Aspect Details:
 Sprint 1 that is locomotion involves the chasis and four wheels along with motors fixed to it.
 
 1.This chasis acts as an important part for sprint 2 (that is collection of waste through  conveyor belt) to hold it in so that it has some support to rotate on the rollers.
+
 2. The collected waste is dumped into the trash pan which is supported by the chasis to be held on a particular place.
 
 Build System View : 
