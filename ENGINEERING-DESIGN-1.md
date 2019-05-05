@@ -36,7 +36,7 @@
   <tr>
 <tr>
     <td>What should be the minimum weight that a robot should lift?</td>
-    <td>It should be able to accommodate the waste upto 400 gms.</td>
+    <td>It should be able to accommodate the waste upto 250 gms.</td>
    <tr>
     <td>What is the minimum time that the robot should work continuously?</td>
     <td>The robot should be able to work atleast for 3 hours continuously.</td>
@@ -77,7 +77,7 @@
   <tr>
 <tr>
     <td>Based on the weight upto which the  robot can lift.</td>
-    <td>Robot should be able to lift atleast waste of 500gms.</td>
+    <td>Robot should be able to lift atleast waste of 250gms.</td>
    <tr>
     <td>Based on the time upto which it can work continuously</td>
     <td>It should be able to work atleast for 3 hour.</td>
@@ -147,12 +147,12 @@ Design a robot which collects the waste from the sand,which is easy to operate, 
 ### 5.List of Constraints:-
 1) The weight of the robot should not exceed 4kg.
 2) The robot should not be more than 100cms in height.
-3) It should be able to accommodate waste upto 400gms.
+3) It should be able to accommodate waste upto 250gms.
 4) The robot should atleast work for 3 hour continuously.
 5) The cost of the robot should not exceed Rs.4000/-
 
 Problem definition(Version 1.2)
-Design a robot which collects the waste from the sand,which is easy to operate, easily transportable and controlled by the user remotely.The weight and height of the robot should not exceed 4kg and 100cms respectively.It should be able to accommodate the waste upto 400gms and work for atleast 3hour continuously using the power source and the cost should not exceed Rs.4000/-
+Design a robot which collects the waste from the sand,which is easy to operate, easily transportable and controlled by the user remotely.The weight and height of the robot should not exceed 4kg and 100cms respectively.It should be able to accommodate the waste upto 250gms and work for atleast 3hour continuously using the power source and the cost should not exceed Rs.4000/-
 
 
 
@@ -163,6 +163,6 @@ Design a robot which collects the waste from the sand,which is easy to operate, 
 
 ### 7.Problem definition(Version 1.3)
 
-Design a robot which collects the waste from the sand,which is easy to operate, easily transportable and controlled by the user remotely.The weight and height of the robot should not exceed 3kg and 50cms respectively.It should be able to accommodate the waste upto 500gms and work atleast for 3 hours continuously and the cost should not exceed Rs.4000/- .The robot should be able to move as directed by the user remotely and collect the waste and put it on the trash pan by separating it from the sand.
+Design a robot which collects the waste from the sand,which is easy to operate, easily transportable and controlled by the user remotely.The weight and height of the robot should not exceed 3kg and 50cms respectively.It should be able to accommodate the waste upto 250gms and work atleast for 3 hours continuously and the cost should not exceed Rs.4000/- .The robot should be able to move as directed by the user remotely and collect the waste and put it on the trash pan by separating it from the sand.
 
 
